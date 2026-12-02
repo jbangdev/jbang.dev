@@ -45,23 +45,24 @@ layout: splash
     if(window.location.search.startsWith("?jbang://")) {
       return window.location.search.substring(1);
     }
+    // URLSearchParams already decodes the parameter once, so the jbang:// URI's own %-escapes (e.g. %2F) stay intact
     const params = new URLSearchParams(window.location.search);
     if (params.has("uri")) {
-      return decodeURIComponent(params.get("uri"));
+      return params.get("uri");
     }
 
     // Check if any query parameter starts with jbang://
     for (const [key, value] of params.entries()) {
       if (value.startsWith("jbang://")) {
-        return decodeURIComponent(value);
+        return value;
       }
     }
     if (window.location.hash.startsWith("#jbang://")) {
-      return decodeURIComponent(window.location.hash.slice(1));
+      return window.location.hash.slice(1);
     }
     const path = window.location.pathname;
     if (path.startsWith("/launch/")) {
-      return "jbang://" + decodeURIComponent(path.replace("/launch/", ""));
+      return "jbang://" + path.replace("/launch/", "");
     }
     return null;
   }
