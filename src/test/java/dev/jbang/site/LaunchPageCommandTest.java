@@ -99,4 +99,32 @@ public class LaunchPageCommandTest {
             assertEquals(List.of(), scriptErrors);
         }
     }
+
+    @Test
+    void commandSitsRightBelowTheLaunchButton() {
+        try (BrowserContext context = browser.newContext()) {
+            Page page = context.newPage();
+            // without a jbang:// URL there is no command to show
+            page.navigate(launchPage.toString());
+            assertEquals(false, page.isVisible("#cli-command"));
+            assertEquals(false, page.isVisible("#copy-btn"));
+
+            page.navigate(launchPage + "?uri=" + URLEncoder.encode("jbang:///run/hello.java", StandardCharsets.UTF_8),
+                    new Page.NavigateOptions().setWaitUntil(WaitUntilState.COMMIT));
+            page.waitForFunction("document.getElementById('uri-display')?.textContent.startsWith('jbang:')");
+            assertEquals(true, page.isVisible("#cli-command"));
+
+            // in reading order: launch button, the command to run by hand, then what to install
+            assertEquals(List.of("launch-btn", "cli-command", "copy-btn", "download-intro"), page.evaluate("""
+                    [...document.querySelectorAll('#launch-btn, #cli-command, #copy-btn, #download-intro')].map((e) => e.id)
+                    """));
+            // nothing but the line introducing it sits between the button and the command
+            assertEquals(true, page.evaluate("""
+                    (() => {
+                      const top = (id) => document.getElementById(id).getBoundingClientRect().top;
+                      return top('cli-command') - top('launch-btn') < 200;
+                    })()
+                    """));
+        }
+    }
 }

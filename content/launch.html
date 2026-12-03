@@ -16,7 +16,13 @@ layout: splash
     
     <p>Click the button below to launch JBang:</p>
     <button id="launch-btn" class="btn btn--primary" style="margin: 1rem 0;">🚀 Launch JBang Now</button>
-    
+
+    <div id="manual-command" hidden>
+      <p>Or run the command manually in your terminal:</p>
+      <p><code id="cli-command"></code></p>
+      <p><a href="#" id="copy-btn" class="btn btn--inverse">📋 Copy Command</a></p>
+    </div>
+
     <p>If nothing happens, JBang might not be installed.</p>
 
     <div class="launch-message">
@@ -36,12 +42,6 @@ layout: splash
           <summary>Downloads for other systems</summary>
           <p id="download-other-links"></p>
         </details>
-      </div>
-      
-      <div>
-        <p>Or run the command manually in your terminal:</p>
-        <p><code id="cli-command"></code></p>
-        <a href="#" id="copy-btn" class="btn btn--inverse">📋 Copy Command</a>
       </div>
     </div>
 </center>
@@ -143,6 +143,7 @@ layout: splash
   if (jbangUri && jbangUri.startsWith("jbang://")) {
     const cliCmd = parseToCLI(jbangUri);
     document.getElementById("cli-command").textContent = cliCmd;
+    document.getElementById("manual-command").hidden = false;
 
     const copyButton = document.getElementById("copy-btn");
     copyButton.addEventListener("click", async (e) => {
