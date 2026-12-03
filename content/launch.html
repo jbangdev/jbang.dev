@@ -40,7 +40,7 @@ layout: splash
       
       <div>
         <p>Or run the command manually in your terminal:</p>
-        <coe id="cli-command"></code>
+        <p><code id="cli-command"></code></p>
         <a href="#" id="copy-btn" class="btn btn--inverse">📋 Copy Command</a>
       </div>
     </div>
@@ -111,16 +111,28 @@ layout: splash
     return null;
   }
 
+  // The command JBang Launch runs for a jbang:// URI, same rules as UrlConverter in jbangdev/jbang-launch:
+  // every path segment is one argument, percent-decoded. Done by hand because new URL() would
+  // resolve "..", re-encode characters and split off a query.
   function parseToCLI(jbangUri) {
-  //TODO: convert uri to cli command
     try {
-      const uri = new URL(jbangUri);
-      const segments = uri.pathname.split("/").filter(Boolean);
-      const command = segments[0] || "run";
-      const target = segments[1] || "";
-      const args = uri.searchParams.get("args")?.split(",").join(" ") || "";
-      return `jbang ${command} ${target} ${args}`.trim();
+      // a query (?...) and a fragment (#...) are not part of the command
+      const match = /^jbang:\/\/([^\/?#]*)([^?#]*)/i.exec(jbangUri);
+      if (!match) {
+        return jbangUri;
+      }
+      // without the third slash (jbang://run/x) the first argument sits where a host would
+      const [, first, rest] = match;
+      // a single trailing slash is ignored; an empty last argument is written as //
+      const path = rest.endsWith("/") ? rest.slice(0, -1) : rest;
+      const args = (first ? [first] : []).concat(path.split("/").slice(1)).map(decodeURIComponent);
+      if (args.length === 0) {
+        return jbangUri;
+      }
+      const quote = (arg) => arg === "" || /[ "']/.test(arg) ? `"${arg.replaceAll('"', '\\"')}"` : arg;
+      return ["jbang", ...args.map(quote)].join(" ");
     } catch {
+      // not valid percent-encoding
       return jbangUri;
     }
   }
@@ -132,11 +144,14 @@ layout: splash
     const cliCmd = parseToCLI(jbangUri);
     document.getElementById("cli-command").textContent = cliCmd;
 
-    // Add event listener for copy button
-    /*document.getElementById("copy-btn").addEventListener("click", (e) => {
+    const copyButton = document.getElementById("copy-btn");
+    copyButton.addEventListener("click", async (e) => {
       e.preventDefault();
-      navigator.clipboard.writeText(cliCmd);
-    });*/
+      await navigator.clipboard.writeText(cliCmd);
+      const label = copyButton.textContent;
+      copyButton.textContent = "✅ Copied";
+      setTimeout(() => { copyButton.textContent = label; }, 2000);
+    });
 
     // Add event listener for manual launch button
     document.getElementById("launch-btn").addEventListener("click", (e) => {
@@ -154,11 +169,6 @@ layout: splash
     } catch (e) {
       console.log("Could not redirect to jbang:// URI");
     }
-
-    // Show fallback after 3 seconds
-    setTimeout(() => {
-      document.getElementById("fallback").classList.remove("hidden");
-    }, 3000);
   }
 </script>
 |}
