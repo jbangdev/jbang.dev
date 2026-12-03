@@ -29,7 +29,13 @@ layout: splash
       <h2>🛠 You can still try it right now</h2>
       
       <div>
-        <a href="https://github.com/jbang/jbang-launch" class="btn btn--primary">Install JBang Launch</a>
+        <p id="download-intro">Install JBang Launch (early access):</p>
+        <p id="download-primary"></p>
+        <p><a href="https://github.com/jbangdev/jbang-launch#readme">All downloads and install notes</a></p>
+        <details id="download-other" hidden>
+          <summary>Downloads for other systems</summary>
+          <p id="download-other-links"></p>
+        </details>
       </div>
       
       <div>
@@ -40,7 +46,45 @@ layout: splash
     </div>
 </center>
 
+<script src="/assets/js/launch-download.js"></script>
 <script>
+  function showDownloads(system) {
+    const downloads = pickJBangLaunchDownloads(system);
+    const button = (l, cls) => {
+      const a = document.createElement("a");
+      a.href = l.url;
+      a.className = "btn " + cls;
+      a.textContent = l.label;
+      return a;
+    };
+    const fill = (id, links, cls) => {
+      const el = document.getElementById(id);
+      el.replaceChildren();
+      links.forEach((l) => el.append(button(l, cls), " "));
+    };
+
+    document.getElementById("download-intro").textContent = downloads.os
+      ? `Install JBang Launch (early access) for ${downloads.os}:`
+      : "JBang Launch (early access) is available for macOS, Windows and Linux:";
+    fill("download-primary", downloads.primary, "btn--primary");
+    fill("download-other-links", downloads.other, "btn--light-outline");
+    const other = document.getElementById("download-other");
+    other.hidden = false;
+    // nothing to suggest for this system, so show the whole list right away
+    other.open = downloads.primary.length === 0;
+  }
+
+  const system = {
+    userAgent: navigator.userAgent,
+    platform: navigator.userAgentData?.platform || navigator.platform,
+    maxTouchPoints: navigator.maxTouchPoints,
+  };
+  showDownloads(system);
+  // Chromium browsers can tell Apple Silicon from Intel and x86 from ARM, others cannot
+  navigator.userAgentData?.getHighEntropyValues?.(["architecture"])
+    .then((values) => showDownloads({ ...system, architecture: values.architecture }))
+    .catch(() => {});
+
   function getJBangURI() {
     if(window.location.search.startsWith("?jbang://")) {
       return window.location.search.substring(1);

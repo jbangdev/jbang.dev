@@ -5,7 +5,9 @@ import io.quarkiverse.roq.testing.RoqAndRoll;
 import org.junit.jupiter.api.Test;
 import io.restassured.RestAssured;
 
+import static org.hamcrest.Matchers.allOf;
 import static org.hamcrest.Matchers.containsString;
+import static org.hamcrest.Matchers.not;
 
 @QuarkusTest
 @RoqAndRoll
@@ -63,4 +65,24 @@ public class JBangSiteTest {
 
 
     }
-} 
+
+    @Test
+    public void testLaunchPageDownloads() {
+        RestAssured.when().get("/launch")
+                .then()
+                .log().ifValidationFails()
+                .statusCode(200)
+                .body(allOf(
+                    // without JavaScript there is still a working link to all downloads
+                    containsString("href=\"https://github.com/jbangdev/jbang-launch#readme\""),
+                    // the old link pointed at the wrong GitHub org
+                    not(containsString("github.com/jbang/jbang-launch")),
+                    containsString("src=\"/assets/js/launch-download.js\"")));
+
+        RestAssured.when().get("/assets/js/launch-download.js")
+                .then()
+                .log().ifValidationFails()
+                .statusCode(200)
+                .body(containsString("pickJBangLaunchDownloads"));
+    }
+}
