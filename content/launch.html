@@ -41,7 +41,7 @@ layout: splash
       <div>
         <p>Or run the command manually in your terminal:</p>
         <coe id="cli-command"></code>
-        <a href="#" id="copy-btn" class="btn btn--light-outline">📋 Copy Command</a>
+        <a href="#" id="copy-btn" class="btn btn--inverse">📋 Copy Command</a>
       </div>
     </div>
 </center>
@@ -67,7 +67,7 @@ layout: splash
       ? `Install JBang Launch (early access) for ${downloads.os}:`
       : "JBang Launch (early access) is available for macOS, Windows and Linux:";
     fill("download-primary", downloads.primary, "btn--primary");
-    fill("download-other-links", downloads.other, "btn--light-outline");
+    fill("download-other-links", downloads.other, "btn--inverse");
     const other = document.getElementById("download-other");
     other.hidden = false;
     // nothing to suggest for this system, so show the whole list right away

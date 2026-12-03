@@ -11,11 +11,13 @@ import java.util.stream.Stream;
 
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.Arguments;
+import org.junit.jupiter.params.provider.EnumSource;
 import org.junit.jupiter.params.provider.MethodSource;
 
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserContext;
 import com.microsoft.playwright.Page;
+import com.microsoft.playwright.options.ColorScheme;
 
 import io.quarkiverse.playwright.InjectPlaywright;
 import io.quarkiverse.playwright.WithPlaywright;
@@ -118,6 +120,61 @@ public class LaunchPageDownloadTest {
             assertEquals(false, page.evaluate("document.getElementById('download-other').hidden"));
         }
     }
+
+    /**
+     * The site has a light and a dark theme, and a button style made for one can be invisible in the other.
+     */
+    @ParameterizedTest(name = "{0} theme")
+    @EnumSource(ColorScheme.class)
+    void downloadButtonsAreReadableInEveryTheme(ColorScheme scheme) {
+        // NO_PREFERENCE is the light theme too, which is what a browser without a preference gets
+        String theme = scheme == ColorScheme.DARK ? "dark" : "light";
+        try (BrowserContext context = browser.newContext(
+                new Browser.NewContextOptions().setUserAgent(MAC).setColorScheme(scheme))) {
+            Page page = context.newPage();
+            page.navigate(launchPage.toString());
+            assertEquals(theme, page.evaluate("document.documentElement.getAttribute('data-theme')"));
+
+            page.evaluate("document.getElementById('download-other').open = true");
+            @SuppressWarnings("unchecked")
+            List<String> unreadable = (List<String>) page.evaluate(UNREADABLE_BUTTONS);
+
+            assertEquals(List.of(), unreadable, "buttons with a text contrast below 4.5:1 in the " + theme + " theme");
+        }
+    }
+
+    /**
+     * Lists the buttons whose text has less than the WCAG AA contrast (4.5:1) against what is behind it:
+     * the button's own background, or the nearest opaque background of an ancestor.
+     */
+    private static final String UNREADABLE_BUTTONS = """
+            () => {
+              const rgb = (c) => c.match(/[\\d.]+/g).map(Number);
+              const luminance = (c) => {
+                const [r, g, b] = rgb(c).map((v) => {
+                  v /= 255;
+                  return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+                });
+                return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+              };
+              const background = (el) => {
+                for (let e = el; e; e = e.parentElement) {
+                  const c = getComputedStyle(e).backgroundColor;
+                  const parts = rgb(c);
+                  if (parts.length < 4 || parts[3] > 0.5) return c;
+                }
+                return 'rgb(255, 255, 255)';
+              };
+              const unreadable = [];
+              for (const a of document.querySelectorAll('#download-primary a, #download-other-links a, #copy-btn')) {
+                const text = luminance(getComputedStyle(a).color);
+                const bg = luminance(background(a));
+                const contrast = (Math.max(text, bg) + 0.05) / (Math.min(text, bg) + 0.05);
+                if (contrast < 4.5) unreadable.push(a.textContent + ' (' + contrast.toFixed(1) + ':1)');
+              }
+              return unreadable;
+            }
+            """;
 
     /** File names of the links, after checking that they all point at the early-access release. */
     private static List<String> files(Page page, String selector) {
