@@ -85,4 +85,35 @@ public class JBangSiteTest {
                 .statusCode(200)
                 .body(containsString("pickJBangLaunchDownloads"));
     }
+
+    /*
+     * SignPath Foundation, which signs the Windows binaries, requires a code signing policy
+     * that is reachable from the home page and the download page.
+     */
+    @Test
+    public void testCodeSigningPolicy() {
+        RestAssured.when().get("/code-signing-policy")
+                .then()
+                .log().ifValidationFails()
+                .statusCode(200)
+                .body(allOf(
+                    containsString("Code signing policy"),
+                    containsString("Free code signing provided by"),
+                    containsString("href=\"https://signpath.io\""),
+                    containsString("certificate by"),
+                    containsString("href=\"https://signpath.org\""),
+                    containsString("Committers and reviewers"),
+                    containsString("Approvers"),
+                    containsString("id=\"privacy-policy\""),
+                    containsString("JBANG_NO_VERSION_CHECK")));
+
+        for (String page : new String[] { "/", "/download" }) {
+            RestAssured.when().get(page)
+                    .then()
+                    .log().ifValidationFails()
+                    .statusCode(200)
+                    // the footer link is relative to the page, like the other links on the site
+                    .body(containsString("code-signing-policy/\">Code signing policy</a>"));
+        }
+    }
 }
