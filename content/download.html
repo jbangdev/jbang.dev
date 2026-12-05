@@ -129,7 +129,7 @@ layout: splash
   <div id="windows" class="tab-content">
     <h3>curl/iex</h3>
     <p>Powershell:</p>
-    <pre>iex "& { $(iwr https://ps.jbang.dev) } app setup"</pre>
+    <pre>iex "& { $(iwr -useb https://ps.jbang.dev) } app setup"</pre>
     <p>GitBash/cygwin/mingwin/WSL:</p>
     <pre>curl -Ls https://sh.jbang.dev | bash -s - app setup</pre>
     <h3><a href="https://chocolatey.org/">Chocolatey</a></h3>
@@ -145,7 +145,7 @@ scoop install jbang</pre>
     <p>Unzip the <a href="https://github.com/jbangdev/jbang/releases/latest">latest binary release</a>, put the jbang-[version]/bin folder in to your $PATH and you are set.</p>
     <h3>Zero install</h3>
     <p>You can run download and run jbang directly using Powershell with:</p>
-    <pre>iex "& { $(iwr https://ps.jbang.dev) } [jbang arguments]"</pre>
+    <pre>iex "& { $(iwr -useb https://ps.jbang.dev) } [jbang arguments]"</pre>
     <p>or if you have bash based shell/terminal:</p>
     <pre>curl -Ls https://sh.jbang.dev | bash -s - [jbang arguments]</pre>
   </div>

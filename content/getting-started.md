@@ -19,7 +19,7 @@ curl -Ls https://sh.jbang.dev | bash -s - app setup
 
 **Windows (PowerShell):**
 ```powershell
-iex "& { $(iwr https://ps.jbang.dev) } app setup"
+iex "& { $(iwr -useb https://ps.jbang.dev) } app setup"
 ```
 
 **Docker:**
