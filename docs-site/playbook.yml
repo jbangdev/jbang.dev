@@ -3,7 +3,8 @@ site:
   url: /documentation
   start_page: jbang-all::index.adoc
   keys:
-    google_analytics: 'UA-156530423-2'
+    # Same GA4 property as the rest of jbang.dev (data/metadata.yaml)
+    google_analytics: 'G-TNC3Y6H2XY'
 
 asciidoc:
   attributes:
@@ -59,5 +60,5 @@ ui:
   bundle:
     # Pinned release: Antora caches bundles by URL, so bumping the version is what
     # makes local builds pick up a new UI (a "latest" URL stays cached forever).
-    url: https://github.com/jbangdev/jbang-antora-ui/releases/download/v0.0.9/ui-bundle.zip
+    url: https://github.com/jbangdev/jbang-antora-ui/releases/download/v0.0.10/ui-bundle.zip
 

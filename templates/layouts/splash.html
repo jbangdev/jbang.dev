@@ -6,7 +6,7 @@ layout: default
 {#include partials/page__hero.html /}
 
 <div id="main" role="main">
-  <article class="splash" lang="{cdi:metadata.locale}">
+  <article class="splash" lang="{cdi:metadata.locale}"{#if page.data.getBoolean("search", true)} data-pagefind-body{/if}>
     {#include partials/metacontent.html /}
 
     <section class="page__content">

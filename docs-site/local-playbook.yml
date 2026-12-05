@@ -57,4 +57,4 @@ ui:
   bundle:
     # Pinned release: Antora caches bundles by URL, so bumping the version is what
     # makes local builds pick up a new UI (a "latest" URL stays cached forever).
-    url: https://github.com/jbangdev/jbang-antora-ui/releases/download/v0.0.9/ui-bundle.zip
+    url: https://github.com/jbangdev/jbang-antora-ui/releases/download/v0.0.10/ui-bundle.zip

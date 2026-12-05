@@ -1,5 +1,7 @@
 
-{#include partials/search/algolia-search-scripts.html /}
+{#if cdi:metadata.search == true}
+{#include partials/search/pagefind-search.html /}
+{/if}
 
 {#ga4 tag=cdi:metadata.analytics.google.tracking_id /}
 {#include partials/giscus.html /}

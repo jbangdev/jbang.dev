@@ -1,0 +1,20 @@
+# Site search index, built by Pagefind from the generated site.
+# Run after the site is generated: `mise run search-index`
+# (CI does this in .github/actions/build-website).
+#
+# Only content marked with data-pagefind-body is indexed: site pages get it from
+# templates/layouts (opt out with `search: false` in front matter), documentation
+# pages get it from jbang-antora-ui.
+site: target/roq
+
+# The site declares en-US and the docs en; one index for both.
+force_language: en
+
+# Page furniture that sits inside the indexed content.
+exclude_selectors:
+  - ".page__meta"
+  - ".page__share"
+  - ".page__comments"
+  - ".page__related"
+  - ".pagination"
+  - "nav.pagination"

@@ -96,6 +96,20 @@ runs:
       env:
         QUARKUS_ROQ_GENERATOR_BATCH: true
 
+    # Site search: Pagefind indexes the generated HTML into target/roq/pagefind,
+    # so the index always matches what gets deployed (config in pagefind.yml).
+    - name: Build search index
+      shell: bash
+      run: |
+        npx -y pagefind@1.6.0
+        # The documentation alone is 100+ pages; far fewer means content lost its
+        # data-pagefind-body marker (e.g. an older jbang-antora-ui bundle).
+        pages=$(ls target/roq/pagefind/fragment | wc -l)
+        if [ "$pages" -lt 100 ]; then
+          echo "::error::Search index only has $pages pages"
+          exit 1
+        fi
+
     - name: Setup Pages
       if: ${{ inputs.github-pages == 'true' }}
       uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6

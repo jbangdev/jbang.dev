@@ -61,8 +61,6 @@ a:hover {
 @import "minimal-mistakes"; // main partials
 @import "modern"; // modern design system overrides
 
-@import "https://cdn.jsdelivr.net/npm/docsearch.js@2/dist/cdn/docsearch.min.css";
-
 /* ==========================================================================
    THEBE (Jupyter notebook integration)
    ========================================================================== */
@@ -116,14 +114,6 @@ div[class*="thebelab"] button {
 }
 
 .layout--splash {
-    input#search-input {
-        margin-left: 1rem;
-        margin-bottom: .1em;
-        width: 10em;
-        flex-shrink: 1;
-        min-width: 6em;
-    }
-
     .feature__wrapper {
         margin: 0;
         padding: 2em 0;

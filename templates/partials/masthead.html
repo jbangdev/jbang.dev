@@ -16,7 +16,7 @@
         </ul>
         <div class="masthead__actions">
           {#if cdi:metadata.search == true}
-          <input id="search-input" type="text" placeholder="Search...">
+          <pagefind-modal-trigger class="jb-search-trigger" placeholder="Search..."></pagefind-modal-trigger>
           {/if}
           <button id="theme-toggle" class="jb-theme-toggle" type="button" aria-label="Theme" title="Theme">
             <i class="fas fa-circle-half-stroke jb-icon-auto" aria-hidden="true"></i>
