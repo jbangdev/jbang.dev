@@ -9,7 +9,7 @@ layout: default
 {/if}
 
 <div id="main" role="main">
-  <article class="page">
+  <article class="page"{#if page.data.getBoolean("search", true)} data-pagefind-body{/if}>
     {#include partials/metacontent.html /}
 
     <div class="page__inner-wrap">

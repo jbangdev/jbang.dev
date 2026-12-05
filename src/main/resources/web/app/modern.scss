@@ -210,8 +210,8 @@ a:hover {
   flex: 0 1 auto;
 }
 
-/* Narrow screens: keep the logo, shrink the search box instead.
-   The search box is the input, or DocSearch's wrapper span once it loads. */
+/* Narrow screens: keep the logo, shrink the search button instead
+   (the button itself is styled in public/assets/search/search.css). */
 .greedy-nav .site-logo {
   flex: none;
 }
@@ -224,11 +224,8 @@ a:hover {
 
 .masthead__actions > :first-child {
   flex: 0 1 auto;
-  min-width: 4.5em;
-}
-
-.masthead__actions #search-input {
-  max-width: 100%;
+  width: 8.5rem; /* same as the docs header (jbang-antora-ui) */
+  min-width: 2.5rem;
 }
 
 /* Some pages style plain <button>s; keep the hamburger the same size everywhere */
@@ -241,8 +238,7 @@ a:hover {
     margin-left: 0.5rem;
   }
 
-  .masthead__actions > :first-child,
-  .layout--splash .masthead__actions input#search-input {
+  .masthead__actions > :first-child {
     margin-left: 0;
   }
 }
@@ -255,23 +251,6 @@ a:hover {
   .greedy-nav a.site-title {
     margin-right: 0.5rem;
   }
-}
-
-#search-input {
-  background: var(--jb-surface);
-  color: var(--jb-text);
-  border: 1px solid var(--jb-border);
-  border-radius: 999px;
-  padding: 0.35rem 0.85rem;
-  font-size: 0.85rem;
-  font-family: var(--jb-font-sans);
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
-}
-
-#search-input:focus {
-  outline: none;
-  border-color: var(--jb-accent);
-  box-shadow: 0 0 0 3px var(--jb-accent-soft);
 }
 
 .jb-theme-toggle {

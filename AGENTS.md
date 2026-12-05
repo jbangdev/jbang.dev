@@ -57,6 +57,16 @@ When skills are added, renamed, or updated in `jbangdev/agent-skills`, the index
 
 GitHub Pages does not support custom HTTP headers. The HTML `<link>` elements in `head/custom.html` serve as the fallback. For proper `Link:` HTTP headers, configure a Cloudflare Transform Rule (Modify Response Header) on the homepage.
 
+## Search
+
+Site search is [Pagefind](https://pagefind.app): a static index built from the generated HTML, no external service.
+
+- **Index:** `npx pagefind` (config in `pagefind.yml`) runs after the site is generated and writes `target/roq/pagefind/`. CI does this in `.github/actions/build-website`; locally use `mise run search-index` (`mise generate` includes it). `quarkus dev` has no index, so search is empty there.
+- **What gets indexed:** only content marked `data-pagefind-body`. Site pages get it from `templates/layouts/single.html` and `splash.html`; set `search: false` in a page's front matter to leave it out. Documentation pages get it from `jbang-antora-ui` (`article.hbs`).
+- **UI:** Pagefind's Component UI: `<pagefind-modal-trigger>` in `templates/partials/masthead.html`, the rest in `templates/partials/search/pagefind-search.html`. The docs header in `jbang-antora-ui` uses the same elements.
+- **Shared files:** `public/assets/search/search.js` (site root detection, ranking, analytics) and `search.css` (colours) are loaded by both the site and the docs, so change search behaviour there, once.
+- **Analytics:** `search.js` sends GA4 `search` (`search_term`, `results_count`) once per settled query and `select_content` when a result is clicked. Pagefind falls back to partial matches, so `results_count` is rarely 0 even for nonsense queries. The docs use the same GA4 property as the site, set in `docs-site/playbook.yml` (`site.keys.google_analytics`).
+
 ## Security & Configuration Tips
 - Do not commit secrets or tokens. Site behavior is configured via `src/main/resources/application.properties`.
 - Verify generated output in `target/roq/` before merging.

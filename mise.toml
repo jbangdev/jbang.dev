@@ -8,7 +8,11 @@ watchexec = "2.3.2"
 
 [tasks.generate]
 description = "Build and run Roq generator; show output hint"
-run = "quarkus build -Dquarkus.roq.generator.batch && quarkus run && echo 'Open target/roq/index.html'"
+run = "quarkus build -Dquarkus.roq.generator.batch && quarkus run && mise run search-index && echo 'Open target/roq/index.html'"
+
+[tasks.search-index]
+description = "Build the Pagefind search index into target/roq/pagefind (see pagefind.yml)"
+run = "npx -y pagefind@1.6.0"
 
 [tasks.serve]
 description = "Serve Roq UI"
