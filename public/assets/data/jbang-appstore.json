@@ -1,11 +1,11 @@
 {
   "aliasCount": 1011,
-  "templateCount": 86,
+  "templateCount": 83,
   "catalogs": [
     {
       "owner": "apple",
       "name": "pkl",
-      "stars": 11600,
+      "stars": 11602,
       "icon": "https://avatars.githubusercontent.com/u/10639145?v\u003d4",
       "link": "https://github.com/apple/pkl/blob/305a20874cd795bf0bc9c3cc5bc8c517dba77e98/jbang-catalog.json",
       "aliases": [
@@ -30,9 +30,9 @@
     {
       "owner": "oshi",
       "name": "oshi",
-      "stars": 5282,
+      "stars": 5283,
       "icon": "https://avatars.githubusercontent.com/u/21304425?v\u003d4",
-      "link": "https://github.com/oshi/oshi/blob/435c3011abbee189742e5dc9ddabcc45f2a6aa15/jbang-catalog.json",
+      "link": "https://github.com/oshi/oshi/blob/6539464642fff837ab5af2bd17ce792204ed330d/jbang-catalog.json",
       "aliases": [
         {
           "a": "json",
@@ -112,7 +112,7 @@
       "name": "jbang",
       "stars": 1889,
       "icon": "https://avatars.githubusercontent.com/u/60074102?v\u003d4",
-      "link": "https://github.com/jbangdev/jbang/blob/ce3a6d829a3fda816a88ddcbcdc03db9023209d0/docs/modules/ROOT/examples/jbang-catalog.json",
+      "link": "https://github.com/jbangdev/jbang/blob/1cbe20d7bb37416309f95e9a053e30ee27ddcbe8/docs/modules/ROOT/examples/jbang-catalog.json",
       "aliases": [
         {
           "a": "jbang-fmt",
@@ -122,21 +122,6 @@
         }
       ],
       "templates": [
-        {
-          "a": "gpt",
-          "d": "\u003cp\u003eTemplate using ChatGPT (requires --preview and OPENAI_API_KEY)\u003c/p\u003e\n",
-          "c": "gpt@jbangdev/jbang~src/main/resources"
-        },
-        {
-          "a": "gpt.kt",
-          "d": "\u003cp\u003eTemplate using ChatGPT for kotlin (requires --preview and OPENAI_API_KEY)\u003c/p\u003e\n",
-          "c": "gpt.kt@jbangdev/jbang~src/main/resources"
-        },
-        {
-          "a": "gpt.groovy",
-          "d": "\u003cp\u003eTemplate using ChatGPT for groovy (requires --preview and OPENAI_API_KEY)\u003c/p\u003e\n",
-          "c": "gpt.groovy@jbangdev/jbang~src/main/resources"
-        },
         {
           "a": "agent",
           "d": "\u003cp\u003eAgent template\u003c/p\u003e\n",
@@ -561,7 +546,7 @@
       "name": "citrus",
       "stars": 487,
       "icon": "https://avatars.githubusercontent.com/u/27848811?v\u003d4",
-      "link": "https://github.com/citrusframework/citrus/blob/8be9e5eb347e3d22eff2aa989318e8a4d242c684/jbang-catalog.json",
+      "link": "https://github.com/citrusframework/citrus/blob/fad006e6a0e2957c936ef9017559db45f1adf763/jbang-catalog.json",
       "aliases": [
         {
           "a": "citrus",
@@ -577,7 +562,7 @@
       "name": "hibernate-reactive",
       "stars": 472,
       "icon": "https://avatars.githubusercontent.com/u/348262?v\u003d4",
-      "link": "https://github.com/hibernate/hibernate-reactive/blob/d5537f8e25187915a32245a8dd8321e18bbe5635/jbang-catalog.json",
+      "link": "https://github.com/hibernate/hibernate-reactive/blob/9096cef0e56e4937c42c92aca5726c013a602f85/jbang-catalog.json",
       "aliases": [
         {
           "a": "example",
@@ -633,9 +618,9 @@
     {
       "owner": "jdubois",
       "name": "boot-ui",
-      "stars": 351,
+      "stars": 352,
       "icon": "https://avatars.githubusercontent.com/u/316835?v\u003d4",
-      "link": "https://github.com/jdubois/boot-ui/blob/c88b4ed4e22be40afd3bff68fc07018098a99ea9/jbang-catalog.json",
+      "link": "https://github.com/jdubois/boot-ui/blob/5d8fe7b728565bd1de919b1c2a6f148ea1f76673/jbang-catalog.json",
       "aliases": [
         {
           "a": "bootui",
@@ -810,7 +795,7 @@
       "name": "jenesis",
       "stars": 103,
       "icon": "https://avatars.githubusercontent.com/u/319352130?v\u003d4",
-      "link": "https://github.com/jenesis/jenesis/blob/7ce5ee8e5c01afa8e64ed1f8c6b5906ca40b5bba/jbang-catalog.json",
+      "link": "https://github.com/jenesis/jenesis/blob/7b1ca567b3286009e7eaca9aa8773b55d96bfe76/jbang-catalog.json",
       "aliases": [
         {
           "a": "jenesis-make",
@@ -885,7 +870,7 @@
       "name": "incus-spawn",
       "stars": 70,
       "icon": "https://avatars.githubusercontent.com/u/42573?v\u003d4",
-      "link": "https://github.com/Sanne/incus-spawn/blob/225070a273b6876d7671a3de777a35249428a188/jbang-catalog.json",
+      "link": "https://github.com/Sanne/incus-spawn/blob/48d0404aa20bc8f701b6bdfc0bc19a0cade81e37/jbang-catalog.json",
       "aliases": [
         {
           "a": "isx",
@@ -1808,7 +1793,7 @@
       "name": "drivine4j",
       "stars": 15,
       "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
-      "link": "https://github.com/liberation-data/drivine4j/blob/d28d90fbda419ecf5f15b4c66a589d3db9322d82/jbang-catalog.json",
+      "link": "https://github.com/liberation-data/drivine4j/blob/50d8518638bee8c5550847f9244e3d97c9798284/jbang-catalog.json",
       "aliases": [
         {
           "a": "drivine",
@@ -1840,7 +1825,7 @@
       "name": "jbang.dev",
       "stars": 14,
       "icon": "https://avatars.githubusercontent.com/u/60074102?v\u003d4",
-      "link": "https://github.com/jbangdev/jbang.dev/blob/bc1df1217c1ddc5c1bcd089b75256efc399fdf66/public/jbang-catalog.json",
+      "link": "https://github.com/jbangdev/jbang.dev/blob/a93636006f82df667db91b5930e7129029fc5f6d/public/jbang-catalog.json",
       "aliases": [
         {
           "a": "main",
@@ -2759,7 +2744,7 @@
       "name": "jbang-catalog",
       "stars": 4,
       "icon": "https://avatars.githubusercontent.com/u/11964329?v\u003d4",
-      "link": "https://github.com/debezium/jbang-catalog/blob/5ec5ea55b40dfaf24ef2b4fdf44528c90f1d0af4/jbang-catalog.json",
+      "link": "https://github.com/debezium/jbang-catalog/blob/70da6f406f7d9f03c22c6c49188034249bca4478/jbang-catalog.json",
       "aliases": [
         {
           "a": "debezium",
@@ -2944,7 +2929,7 @@
       "name": "logaperture",
       "stars": 3,
       "icon": "https://avatars.githubusercontent.com/u/6036847?v\u003d4",
-      "link": "https://github.com/ddeuchert/logaperture/blob/d8173a86793bbefbbcbbb90d6498e80ab52d7dcc/jbang-catalog.json",
+      "link": "https://github.com/ddeuchert/logaperture/blob/2d29e69a57bf94f94c9d2c7826bfe7643338559e/jbang-catalog.json",
       "aliases": [
         {
           "a": "logctl",
@@ -3329,6 +3314,80 @@
       "templates": []
     },
     {
+      "owner": "liberation-data",
+      "name": "fornax4j",
+      "stars": 3,
+      "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
+      "link": "https://github.com/liberation-data/fornax4j/blob/91c255b086058b2d52b1ed9edf57773f9fb13de6/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "fornax",
+          "d": "\u003cp\u003eFornax: open models in-process on your GPU, from Java. jbang fornax@fornax4j chat qwen3-4b; also image, song, speak, transcribe, see, pull, list, server\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.3.5",
+          "c": "fornax@liberation-data/fornax4j"
+        },
+        {
+          "a": "chat",
+          "d": "\u003cp\u003eChat with a language model, downloaded on first use: jbang chat@fornax4j qwen3-4b [\u0026quot;prompt\u0026quot;]\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.3.5",
+          "c": "chat@liberation-data/fornax4j"
+        },
+        {
+          "a": "image",
+          "d": "\u003cp\u003eDraw an image: jbang image@fornax4j flux2-klein \u0026quot;a red fox in the snow\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.3.5",
+          "c": "image@liberation-data/fornax4j"
+        },
+        {
+          "a": "song",
+          "d": "\u003cp\u003eMake a song: jbang song@fornax4j ace-step-turbo \u0026quot;a folk song about rain\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.3.5",
+          "c": "song@liberation-data/fornax4j"
+        },
+        {
+          "a": "speak",
+          "d": "\u003cp\u003eText to speech with Kokoro: jbang speak@fornax4j \u0026quot;Hello from Fornax\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.3.5",
+          "c": "speak@liberation-data/fornax4j"
+        },
+        {
+          "a": "transcribe",
+          "d": "\u003cp\u003eSpeech to text with Whisper: jbang transcribe@fornax4j talk.wav\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.3.5",
+          "c": "transcribe@liberation-data/fornax4j"
+        },
+        {
+          "a": "see",
+          "d": "\u003cp\u003eAsk a vision model about an image: jbang see@fornax4j qwen3-vl-4b photo.jpg\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.3.5",
+          "c": "see@liberation-data/fornax4j"
+        },
+        {
+          "a": "server",
+          "d": "\u003cp\u003eAn OpenAI-compatible HTTP API over Fornax\u0027s models: jbang server@fornax4j\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.3.5",
+          "c": "server@liberation-data/fornax4j"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "glaforge",
+      "name": "arxiv-mcp-server",
+      "stars": 3,
+      "icon": "https://avatars.githubusercontent.com/u/47907?v\u003d4",
+      "link": "https://github.com/glaforge/arxiv-mcp-server/blob/a5f16e522118dcc8560a15f3f08a68787228c354/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "arxiv-mcp",
+          "d": "\u003cp\u003eArXiv MCP Server\u003c/p\u003e\n",
+          "s": "https://github.com/glaforge/arxiv-mcp-server/releases/latest/download/arxiv-mcp-server-runner.jar",
+          "c": "arxiv-mcp@glaforge/arxiv-mcp-server"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "maxandersen",
       "name": "jfrdoc",
       "stars": 3,
@@ -3395,80 +3454,6 @@
           "d": "\u003cp\u003eScript to build Mandrel\u003c/p\u003e\n",
           "s": "mandrel.java",
           "c": "mandrel@galderz/qollider"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "liberation-data",
-      "name": "fornax4j",
-      "stars": 3,
-      "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
-      "link": "https://github.com/liberation-data/fornax4j/blob/c7b8ed76b0929c0c3eaa94f3cf73bb61edfdeda1/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "fornax",
-          "d": "\u003cp\u003eFornax: open models in-process on your GPU, from Java. jbang fornax@fornax4j chat qwen3-4b; also image, song, speak, transcribe, see, pull, list, server\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.3.5",
-          "c": "fornax@liberation-data/fornax4j"
-        },
-        {
-          "a": "chat",
-          "d": "\u003cp\u003eChat with a language model, downloaded on first use: jbang chat@fornax4j qwen3-4b [\u0026quot;prompt\u0026quot;]\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.3.5",
-          "c": "chat@liberation-data/fornax4j"
-        },
-        {
-          "a": "image",
-          "d": "\u003cp\u003eDraw an image: jbang image@fornax4j flux2-klein \u0026quot;a red fox in the snow\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.3.5",
-          "c": "image@liberation-data/fornax4j"
-        },
-        {
-          "a": "song",
-          "d": "\u003cp\u003eMake a song: jbang song@fornax4j ace-step-turbo \u0026quot;a folk song about rain\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.3.5",
-          "c": "song@liberation-data/fornax4j"
-        },
-        {
-          "a": "speak",
-          "d": "\u003cp\u003eText to speech with Kokoro: jbang speak@fornax4j \u0026quot;Hello from Fornax\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.3.5",
-          "c": "speak@liberation-data/fornax4j"
-        },
-        {
-          "a": "transcribe",
-          "d": "\u003cp\u003eSpeech to text with Whisper: jbang transcribe@fornax4j talk.wav\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.3.5",
-          "c": "transcribe@liberation-data/fornax4j"
-        },
-        {
-          "a": "see",
-          "d": "\u003cp\u003eAsk a vision model about an image: jbang see@fornax4j qwen3-vl-4b photo.jpg\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.3.5",
-          "c": "see@liberation-data/fornax4j"
-        },
-        {
-          "a": "server",
-          "d": "\u003cp\u003eAn OpenAI-compatible HTTP API over Fornax\u0027s models: jbang server@fornax4j\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.3.5",
-          "c": "server@liberation-data/fornax4j"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "glaforge",
-      "name": "arxiv-mcp-server",
-      "stars": 3,
-      "icon": "https://avatars.githubusercontent.com/u/47907?v\u003d4",
-      "link": "https://github.com/glaforge/arxiv-mcp-server/blob/a5f16e522118dcc8560a15f3f08a68787228c354/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "arxiv-mcp",
-          "d": "\u003cp\u003eArXiv MCP Server\u003c/p\u003e\n",
-          "s": "https://github.com/glaforge/arxiv-mcp-server/releases/latest/download/arxiv-mcp-server-runner.jar",
-          "c": "arxiv-mcp@glaforge/arxiv-mcp-server"
         }
       ],
       "templates": []
@@ -3572,41 +3557,6 @@
           "a": "jhserr",
           "s": "https://github.com/parttimenerd/jhserr/releases/download/v0.1.0/jhserr.jar",
           "c": "jhserr@parttimenerd/jhserr"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "linux-china",
-      "name": "jbang-rsocket",
-      "stars": 2,
-      "icon": "https://avatars.githubusercontent.com/u/46711?v\u003d4",
-      "link": "https://github.com/linux-china/jbang-rsocket/blob/8feb033c38a2c85ee6dd8dbee1477f2a7e0fd677/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "ClientExample",
-          "s": "src/ClientExample.java",
-          "c": "ClientExample@linux-china/jbang-rsocket"
-        },
-        {
-          "a": "ServerExample",
-          "s": "src/ServerExample.java",
-          "c": "ServerExample@linux-china/jbang-rsocket"
-        },
-        {
-          "a": "ClientExampleKt",
-          "s": "kotlin/src/RSocketClientApp.kt",
-          "c": "ClientExampleKt@linux-china/jbang-rsocket"
-        },
-        {
-          "a": "ServerExampleKt",
-          "s": "kotlin/src/RSocketServerApp.kt",
-          "c": "ServerExampleKt@linux-china/jbang-rsocket"
-        },
-        {
-          "a": "RSocketSpringBootServer",
-          "s": "src/spring/RSocketSpringBootServer.java",
-          "c": "RSocketSpringBootServer@linux-china/jbang-rsocket"
         }
       ],
       "templates": []
@@ -3985,6 +3935,41 @@
           "d": "\u003cp\u003eFind static init calls to classes\u003c/p\u003e\n",
           "s": "ListStaticInit.java",
           "c": "static-init-finder@FroMage"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "linux-china",
+      "name": "jbang-rsocket",
+      "stars": 2,
+      "icon": "https://avatars.githubusercontent.com/u/46711?v\u003d4",
+      "link": "https://github.com/linux-china/jbang-rsocket/blob/8feb033c38a2c85ee6dd8dbee1477f2a7e0fd677/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "ClientExample",
+          "s": "src/ClientExample.java",
+          "c": "ClientExample@linux-china/jbang-rsocket"
+        },
+        {
+          "a": "ServerExample",
+          "s": "src/ServerExample.java",
+          "c": "ServerExample@linux-china/jbang-rsocket"
+        },
+        {
+          "a": "ClientExampleKt",
+          "s": "kotlin/src/RSocketClientApp.kt",
+          "c": "ClientExampleKt@linux-china/jbang-rsocket"
+        },
+        {
+          "a": "ServerExampleKt",
+          "s": "kotlin/src/RSocketServerApp.kt",
+          "c": "ServerExampleKt@linux-china/jbang-rsocket"
+        },
+        {
+          "a": "RSocketSpringBootServer",
+          "s": "src/spring/RSocketSpringBootServer.java",
+          "c": "RSocketSpringBootServer@linux-china/jbang-rsocket"
         }
       ],
       "templates": []
@@ -5826,7 +5811,7 @@
       "name": "core-utils",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/149853618?v\u003d4",
-      "link": "https://github.com/krm-demo/core-utils/blob/112f4914675db571d408e555c4466fbeb02de072/jbang-catalog.json",
+      "link": "https://github.com/krm-demo/core-utils/blob/5d0323349dc7f40e0d5739db743c358442f7bc66/jbang-catalog.json",
       "aliases": [
         {
           "a": "th-tool",
@@ -6841,7 +6826,7 @@
       "name": "hello-javafx",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/556695?v\u003d4",
-      "link": "https://github.com/sombriks/hello-javafx/blob/a5987b4bf2b8f9d4cab98f1c46d650b23c588efd/jbang-catalog.json",
+      "link": "https://github.com/sombriks/hello-javafx/blob/3010e1c47db07949e9e6a19951864e9aef08814c/jbang-catalog.json",
       "aliases": [
         {
           "a": "runApp",
@@ -6930,7 +6915,7 @@
       "name": "valp",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/54129?v\u003d4",
-      "link": "https://github.com/maxandersen/valp/blob/72ee0fa7b822ce4ab8a90d0cf8dee6b858ff1b92/jbang-catalog.json",
+      "link": "https://github.com/maxandersen/valp/blob/30e554446b65483c6fb9323c44fd284ab667798c/jbang-catalog.json",
       "aliases": [
         {
           "a": "valp",
@@ -7674,7 +7659,7 @@
       "name": "changelog-news",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/1366654?v\u003d4",
-      "link": "https://github.com/koppor/changelog-news/blob/259a11a00a5cc0fbcf7b2238638707846ae906b3/jbang-catalog.json",
+      "link": "https://github.com/koppor/changelog-news/blob/379f9728edc39346c5dcbdce8058e902a76f8b5b/jbang-catalog.json",
       "aliases": [
         {
           "a": "changelog-news",
