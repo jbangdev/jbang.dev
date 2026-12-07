@@ -1,0 +1,54 @@
+# Factoids the leaking-logo easter egg blobs share in speech bubbles.
+# Rendered to /factoids.json by content/factoids.qute.json; used by public/assets/js/logo-leak.js.
+#   text: keep it short (one or two lines in a ~260px bubble). HTML allowed, e.g. <code>, <em>.
+#   url:  optional "Read more" link (site-relative or absolute).
+list:
+  - text: 'Dependencies go in a comment: <code>//DEPS com.google.code.gson:gson:2.11.0</code>. No pom.xml needed.'
+    url: /documentation/jbang/latest/dependencies.html
+  - text: 'No Java installed? JBang downloads a JDK for you.'
+    url: /documentation/jbang/latest/javaversions.html
+  - text: '<code>//JAVA 21+</code> makes a script ask for Java 21 or newer.'
+    url: /documentation/jbang/latest/javaversions.html
+  - text: 'JBang also runs <code>.jsh</code>, <code>.kt</code> and <code>.groovy</code> files, and even Java inside Markdown.'
+    url: /documentation/jbang/latest/multiple-languages.html
+  - text: 'Run code straight from a URL or a GitHub gist: <code>jbang https://…</code>'
+    url: /documentation/jbang/latest/remote-execution.html
+  - text: 'Before running remote code, JBang asks you to trust where it comes from.'
+    url: /documentation/jbang/latest/remote-execution.html
+  - text: '<code>jbang info.picocli:picocli-codegen:4.6.3</code> runs a jar straight from Maven coordinates.'
+    url: /documentation/jbang/latest/remote-execution.html
+  - text: '<code>jbang app install</code> turns a script into a command on your PATH.'
+    url: /documentation/jbang/latest/app-installation.html
+  - text: '<code>jbang hello@jbangdev</code> runs an alias from a catalog on GitHub.'
+    url: /documentation/jbang/latest/alias_catalogs.html
+  - text: '<code>jbang init --template=cli hello.java</code> gives you a ready-made CLI app.'
+    url: /documentation/jbang/latest/templates.html
+  - text: '<code>jbang edit</code> opens your script in an IDE with its dependencies set up.'
+    url: /documentation/jbang/latest/editing.html
+  - text: '<code>jbang --native hello.java</code> compiles to a native binary with GraalVM.'
+    url: /documentation/jbang/latest/native-images.html
+  - text: '<code>jbang --debug</code> waits for your debugger on port 4004.'
+    url: /documentation/jbang/latest/debugging.html
+  - text: '<code>jbang --interactive</code> drops you into jshell with your script and its dependencies.'
+    url: /documentation/jbang/latest/running.html
+  - text: '<code>//SOURCES</code> pulls more source files into a script.'
+    url: /documentation/jbang/latest/organizing.html
+  - text: '<code>jbang wrapper install</code> adds a <code>./jbang</code> you can commit, like mvnw.'
+    url: /documentation/jbang/latest/cli/jbang-wrapper-install.html
+  - text: 'JBang can bundle your app and a minimal JVM into a single executable.'
+    url: /documentation/jbang/latest/self-contained-executables.html
+  - text: '<code>jbang skill install</code> teaches your AI coding agent about JBang.'
+    url: /documentation/jbang/latest/agent-skills.html
+  - text: '<code>///usr/bin/env jbang "$0" "$@" ; exit $?</code> is valid Java <em>and</em> valid shell.'
+    url: /documentation/jbang/latest/first-script.html
+  - text: 'The logo is a <code>#!</code>: the "bang" in JBang, as in shebang.'
+  - text: 'JBang has passed 3 million downloads.'
+    url: /learn/somehow-jbang-just-passed-3-million-downloads/
+  - text: 'JBang is part of the Commonhaus Foundation.'
+    url: /learn/jbang-moving-into-commonhaus-foundation/
+  - text: 'Python or Node.js shop? jbang-python and jbang-npm run Java from there.'
+    url: /learn/jbang-python-java-in-your-python/
+  - text: 'Browse ready-to-run JBang apps in the AppStore.'
+    url: /appstore/
+  - text: 'You can try JBang in your browser, no install needed.'
+    url: /try/

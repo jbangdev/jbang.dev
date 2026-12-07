@@ -15,6 +15,8 @@
   'use strict';
   if (window.__jbLeakLoaded) return;
   window.__jbLeakLoaded = true;
+  var me = document.currentScript && document.currentScript.src;
+  var SITE = me ? me.replace(/assets\/js\/logo-leak\.js.*$/, '') : '/';
   if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
   // ---- tuning -------------------------------------------------------------------------
@@ -489,6 +491,201 @@
     setTimeout(function () { btn.remove(); }, 6000);
   }
 
+  // ---- talking blobs ------------------------------------------------------------------
+  // Hover (or tap) a blob and it shares a JBang factoid in a speech bubble.
+  // Click it (or tap again) and it pops: the goo bursts and the page reloads to reset.
+  // factoids live in data/factoids.yaml, rendered to /factoids.json; fetched when the leak starts
+  var facts = null;
+  function loadFacts() {
+    fetch(SITE + 'factoids.json').then(function (r) { return r.ok ? r.json() : []; })
+      .then(function (list) { facts = list.filter(function (f) { return f && f.text; }); })
+      .catch(function () { facts = []; });
+  }
+  var HIT = 10, TOUCH_HIT = 22; // how close (css px) to a particle counts as "on the blob"
+  var deck = [], bubble = null, bubbleFor = null, hideTimer = 0, overBubble = false;
+  var mouse = null, pointerType = 'mouse', popping = false, cursorSet = false;
+
+  function nextFact() {
+    if (!facts || !facts.length) return null;
+    if (!deck.length) {
+      deck = facts.slice();
+      for (var i = deck.length - 1; i > 0; i--) { var j = (Math.random() * (i + 1)) | 0, t = deck[i]; deck[i] = deck[j]; deck[j] = t; }
+    }
+    return deck.pop();
+  }
+
+  function blobAt(cx, cy, radius) {
+    var x = cx + window.scrollX, y = cy + window.scrollY, best = null, bd = radius * radius;
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i], dx = p.x - x, dy = p.y - y, d = dx * dx + dy * dy;
+      if (d < bd) { bd = d; best = p; }
+    }
+    return best;
+  }
+
+  function injectStyles() {
+    var st = document.createElement('style');
+    st.textContent =
+      '.jb-leak-bubble{position:fixed;left:0;top:0;z-index:103;max-width:min(260px,calc(100vw - 16px));box-sizing:border-box;' +
+      'padding:.6rem .8rem;background:#fff;color:#111;border:2px solid #111;border-radius:14px;box-shadow:3px 3px 0 #111;' +
+      'font:500 .85rem/1.4 var(--jb-font-sans,system-ui,sans-serif);cursor:pointer;text-align:left;' +
+      'transform-origin:var(--tail,50%) 100%;animation:jb-bubble-in .2s cubic-bezier(.3,1.6,.6,1)}' +
+      '.jb-leak-bubble.below{transform-origin:var(--tail,50%) 0}' +
+      '.jb-leak-bubble code{font:600 .78rem/1.3 var(--jb-font-mono,monospace);background:#eef1f7;color:#111;padding:.05em .3em;' +
+      'border-radius:4px;cursor:inherit;word-break:break-word}' +
+      '.jb-leak-bubble a{display:inline-block;margin-top:.3rem;font-weight:700;color:var(--blob);text-decoration:underline}' +
+      '.jb-leak-bubble::before,.jb-leak-bubble::after{content:"";position:absolute;left:var(--tail,50%);border:solid transparent}' +
+      '.jb-leak-bubble::before{top:100%;margin-left:-10px;border-width:12px 10px 0;border-top-color:#111}' +
+      '.jb-leak-bubble::after{top:100%;margin-left:-7px;margin-top:-1px;border-width:9px 7px 0;border-top-color:#fff}' +
+      '.jb-leak-bubble.below::before{top:auto;bottom:100%;border-width:0 10px 12px;border-bottom-color:#111;border-top-color:transparent}' +
+      '.jb-leak-bubble.below::after{top:auto;bottom:100%;margin-top:0;margin-bottom:-1px;border-width:0 7px 9px;border-bottom-color:#fff;border-top-color:transparent}' +
+      '.jb-leak-bubble.pop{animation:jb-bubble-pop .22s ease-in forwards}' +
+      '@keyframes jb-bubble-in{from{transform:scale(.3);opacity:0}to{transform:scale(1);opacity:1}}' +
+      '@keyframes jb-bubble-pop{40%{transform:scale(1.12)}to{transform:scale(1.5);opacity:0}}';
+    document.head.appendChild(st);
+  }
+
+  function showBubble(p) {
+    clearTimeout(hideTimer); hideTimer = 0;
+    if (bubble && bubbleFor && bubbleFor.c === p.c) { bubbleFor = p; return; }
+    hideBubble();
+    var f = nextFact();
+    if (!f) return; // facts not loaded (yet); the blob can still be popped
+    bubble = document.createElement('div');
+    bubble.className = 'jb-leak-ui jb-leak-bubble no-copy';
+    bubble.setAttribute('role', 'status');
+    bubble.style.setProperty('--blob', 'rgb(' + COLORS[p.c] + ')');
+    var url = f.url ? (f.url.charAt(0) === '/' ? SITE + f.url.slice(1) : f.url) : null;
+    bubble.innerHTML = f.text + (url ? '<br><a href="' + url.replace(/"/g, '&quot;') + '">Read more →</a>' : '');
+    bubble.addEventListener('mouseenter', function () { overBubble = true; clearTimeout(hideTimer); hideTimer = 0; });
+    bubble.addEventListener('mouseleave', function () { overBubble = false; scheduleHide(); });
+    document.body.appendChild(bubble);
+    bubbleFor = p;
+    placeBubble();
+  }
+
+  function hideBubble() {
+    clearTimeout(hideTimer); hideTimer = 0;
+    if (!bubble) return;
+    bubble.remove();
+    bubble = null; bubbleFor = null; overBubble = false;
+  }
+
+  function scheduleHide() {
+    clearTimeout(hideTimer);
+    hideTimer = setTimeout(function () { hideTimer = 0; if (!overBubble && !popping) hideBubble(); }, 500);
+  }
+
+  // anchor the tail to the top of the blob the hovered particle belongs to
+  function placeBubble() {
+    if (!bubble || !bubbleFor) return;
+    var q = bubbleFor, sx = window.scrollX, sy = window.scrollY, R2 = 60 * 60;
+    var top = Infinity, bottom = -Infinity, sum = 0, n = 0;
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i];
+      if (p.c !== q.c) continue;
+      var dx = p.x - q.x, dy = p.y - q.y;
+      if (dx * dx + dy * dy > R2) continue;
+      sum += p.x; n++;
+      if (p.y < top) top = p.y;
+      if (p.y > bottom) bottom = p.y;
+    }
+    var ax = sum / n - sx, vw = document.documentElement.clientWidth;
+    var w = bubble.offsetWidth, h = bubble.offsetHeight, gap = 14 + PR;
+    var left = clamp(ax - w / 2, 8, Math.max(8, vw - w - 8));
+    var y = top - sy - gap - h, below = y < 8;
+    if (below) y = bottom - sy + gap;
+    bubble.classList.toggle('below', below);
+    bubble.style.setProperty('--tail', clamp(ax - left, 18, w - 18) + 'px');
+    bubble.style.transform = '';
+    bubble.style.left = left + 'px';
+    bubble.style.top = y + 'px';
+  }
+
+  function setCursor(on) {
+    if (on === cursorSet) return;
+    cursorSet = on;
+    document.documentElement.style.cursor = on ? 'pointer' : '';
+  }
+
+  // called every frame: blobs move under a still mouse too
+  function updateHover() {
+    if (popping) return;
+    if (mouse && pointerType === 'mouse') {
+      var p = blobAt(mouse[0], mouse[1], HIT);
+      setCursor(!!p);
+      if (p) showBubble(p);
+      else if (bubble && !overBubble && !hideTimer) scheduleHide();
+    }
+    placeBubble();
+  }
+
+  function pop(cx, cy) {
+    if (popping) return;
+    popping = true;
+    setCursor(false);
+    if (bubble) bubble.classList.add('pop');
+    // burst: everything flies away from where you poked it, then fades out
+    var x = cx + window.scrollX, y = cy + window.scrollY;
+    for (var i = 0; i < parts.length; i++) {
+      var p = parts[i], dx = p.x - x, dy = p.y - y, d = Math.sqrt(dx * dx + dy * dy) || 1;
+      var sp = 5 + 12 * Math.exp(-d / 120) + Math.random() * 3;
+      p.vx = dx / d * sp; p.vy = dy / d * sp - 2;
+    }
+    impulseY -= 1;
+    canvas.style.transition = 'opacity .45s ease-in';
+    canvas.style.opacity = '0';
+    wake(); start();
+    setTimeout(function () {
+      var u = new URL(location.href);
+      if (u.searchParams.has('leak')) { u.searchParams.delete('leak'); location.replace(u.href); }
+      else location.reload();
+    }, 500);
+  }
+
+  function setupTalk() {
+    injectStyles();
+    loadFacts();
+    var tap = null, swallowUntil = 0;
+    window.addEventListener('pointerdown', function (e) {
+      pointerType = e.pointerType || 'mouse';
+      tap = pointerType !== 'mouse' ? [e.clientX, e.clientY, performance.now()] : null;
+    }, true);
+    window.addEventListener('pointermove', function (e) {
+      pointerType = e.pointerType || 'mouse';
+      if (pointerType === 'mouse') { mouse = [e.clientX, e.clientY]; updateHover(); }
+    }, { passive: true });
+    // touch: detect taps ourselves, iOS often doesn't fire click on plain page areas
+    window.addEventListener('pointerup', function (e) {
+      if (!tap || (e.pointerType || 'mouse') === 'mouse') return;
+      var moved = Math.abs(e.clientX - tap[0]) + Math.abs(e.clientY - tap[1]), dt = performance.now() - tap[2];
+      tap = null;
+      if (moved < 12 && dt < 600 && handleTap(e, true)) swallowUntil = performance.now() + 600;
+    }, true);
+    document.documentElement.addEventListener('mouseleave', function () { mouse = null; setCursor(false); scheduleHide(); });
+    // capture phase: a blob sits on top of the page, so it gets the click before whatever is underneath
+    document.addEventListener('click', function (e) {
+      if (performance.now() < swallowUntil) { e.preventDefault(); e.stopPropagation(); return; }
+      if (pointerType === 'mouse' && handleTap(e, false)) { e.preventDefault(); e.stopPropagation(); }
+    }, true);
+  }
+
+  // returns true when the tap/click was meant for a blob or bubble
+  function handleTap(e, touch) {
+    if (popping) return true;
+    if (bubble && bubble.contains(e.target)) {
+      if (e.target.closest('a')) return false; // "Read more" just navigates
+      pop(e.clientX, e.clientY);
+      return true;
+    }
+    var p = blobAt(e.clientX, e.clientY, touch ? TOUCH_HIT : HIT);
+    if (!p) { if (touch) hideBubble(); return false; }
+    // touch has no hover: first tap talks, second tap pops
+    if (touch && (!bubble || bubbleFor.c !== p.c)) showBubble(p);
+    else pop(e.clientX, e.clientY);
+    return true;
+  }
+
   // ---- loop ---------------------------------------------------------------------------
   function wake() {
     stillFrames = 0;
@@ -517,6 +714,7 @@
     }
     if (steps === 3) acc = 0;
     render();
+    updateHover();
     var level = Math.abs(tiltX) < 0.005 && Math.abs(tiltV) < 0.001;
     stillFrames = still && level && state === 'done' ? stillFrames + 1 : 0;
     if (stillFrames > 90) { running = false; sleeping = true; return; }
@@ -533,6 +731,7 @@
     setupCanvas();
     scanColliders();
     drawLogo();
+    setupTalk();
     if (!hasMotion) offerMotion();
     lastSX = window.scrollX; lastSY = window.scrollY; lastVX = lastVY = 0;
     start();
