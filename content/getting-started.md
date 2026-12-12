@@ -22,6 +22,8 @@ curl -Ls https://sh.jbang.dev | bash -s - app setup
 iex "& { $(iwr -useb https://ps.jbang.dev) } app setup"
 ```
 
+If PowerShell says that it requires an execution policy, run `Set-ExecutionPolicy RemoteSigned -Scope CurrentUser` one time, and then run the command again ([why](https://www.jbang.dev/documentation/jbang/latest/installation.html#powershell-execution-policy)).
+
 **Docker:**
 ```bash
 docker run -it jbangdev/jbang
