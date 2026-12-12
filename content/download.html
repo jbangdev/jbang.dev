@@ -130,6 +130,7 @@ layout: splash
     <h3>curl/iex</h3>
     <p>Powershell:</p>
     <pre>iex "& { $(iwr -useb https://ps.jbang.dev) } app setup"</pre>
+    <p>If PowerShell says that it requires an execution policy, run <code>Set-ExecutionPolicy RemoteSigned -Scope CurrentUser</code> one time, and then run the command again (<a href="https://www.jbang.dev/documentation/jbang/latest/installation.html#powershell-execution-policy">why</a>).</p>
     <p>GitBash/cygwin/mingwin/WSL:</p>
     <pre>curl -Ls https://sh.jbang.dev | bash -s - app setup</pre>
     <h3><a href="https://chocolatey.org/">Chocolatey</a></h3>
@@ -146,6 +147,7 @@ scoop install jbang</pre>
     <h3>Zero install</h3>
     <p>You can run download and run jbang directly using Powershell with:</p>
     <pre>iex "& { $(iwr -useb https://ps.jbang.dev) } [jbang arguments]"</pre>
+    <p>If PowerShell says that it requires an execution policy, run <code>Set-ExecutionPolicy RemoteSigned -Scope CurrentUser</code> one time, and then run the command again (<a href="https://www.jbang.dev/documentation/jbang/latest/installation.html#powershell-execution-policy">why</a>).</p>
     <p>or if you have bash based shell/terminal:</p>
     <pre>curl -Ls https://sh.jbang.dev | bash -s - [jbang arguments]</pre>
   </div>
