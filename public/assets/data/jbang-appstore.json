@@ -1,13 +1,13 @@
 {
-  "aliasCount": 1020,
+  "aliasCount": 1022,
   "templateCount": 83,
   "catalogs": [
     {
       "owner": "apple",
       "name": "pkl",
-      "stars": 11600,
+      "stars": 11602,
       "icon": "https://avatars.githubusercontent.com/u/10639145?v\u003d4",
-      "link": "https://github.com/apple/pkl/blob/23110cd09971111e5c3e768144892fc07f6b2900/jbang-catalog.json",
+      "link": "https://github.com/apple/pkl/blob/acc8807627f093dfef3258380e5e458cafc36dd5/jbang-catalog.json",
       "aliases": [
         {
           "a": "pkl",
@@ -30,33 +30,38 @@
     {
       "owner": "oshi",
       "name": "oshi",
-      "stars": 5285,
+      "stars": 5286,
       "icon": "https://avatars.githubusercontent.com/u/21304425?v\u003d4",
-      "link": "https://github.com/oshi/oshi/blob/8fb2c518706bce9f942530cc5f78460e321b9610/jbang-catalog.json",
+      "link": "https://github.com/oshi/oshi/blob/0590b4b01f41c66820a89b38ef08512a25ea51cc/jbang-catalog.json",
       "aliases": [
         {
           "a": "json",
-          "s": "com.github.oshi:oshi-demo:7.8.2",
+          "d": "\u003cp\u003eJSON dump of the CPU and memory\u003c/p\u003e\n",
+          "s": "com.github.oshi:oshi-demo:7.9.0",
           "c": "json@oshi/oshi"
         },
         {
           "a": "gui",
-          "s": "com.github.oshi:oshi-demo:7.8.2",
+          "d": "\u003cp\u003eSwing GUI dashboard\u003c/p\u003e\n",
+          "s": "com.github.oshi:oshi-demo:7.9.0",
           "c": "gui@oshi/oshi"
         },
         {
           "a": "detectvm",
-          "s": "com.github.oshi:oshi-demo:7.8.2",
+          "d": "\u003cp\u003eDetect a virtual machine or container\u003c/p\u003e\n",
+          "s": "com.github.oshi:oshi-demo:7.9.0",
           "c": "detectvm@oshi/oshi"
         },
         {
           "a": "id",
-          "s": "com.github.oshi:oshi-demo:7.8.2",
+          "d": "\u003cp\u003eGenerate a hardware-based machine identifier\u003c/p\u003e\n",
+          "s": "com.github.oshi:oshi-demo:7.9.0",
           "c": "id@oshi/oshi"
         },
         {
           "a": "diskstore",
-          "s": "com.github.oshi:oshi-demo:7.8.2",
+          "d": "\u003cp\u003eShow the disk store backing a path\u003c/p\u003e\n",
+          "s": "com.github.oshi:oshi-demo:7.9.0",
           "c": "diskstore@oshi/oshi"
         }
       ],
@@ -188,7 +193,7 @@
     {
       "owner": "tamboui",
       "name": "tamboui",
-      "stars": 706,
+      "stars": 707,
       "icon": "https://avatars.githubusercontent.com/u/251016663?v\u003d4",
       "link": "https://github.com/tamboui/tamboui/blob/d1d864ee565815d2804e1b565cdf9a77511d0dc6/jbang-catalog.json",
       "aliases": [
@@ -544,9 +549,9 @@
     {
       "owner": "citrusframework",
       "name": "citrus",
-      "stars": 486,
+      "stars": 487,
       "icon": "https://avatars.githubusercontent.com/u/27848811?v\u003d4",
-      "link": "https://github.com/citrusframework/citrus/blob/2c2034906613a3a31926fdd835f3094368949320/jbang-catalog.json",
+      "link": "https://github.com/citrusframework/citrus/blob/a3d7891a28fdbc1dc059579a52a7cf50e32b0b15/jbang-catalog.json",
       "aliases": [
         {
           "a": "citrus",
@@ -560,9 +565,9 @@
     {
       "owner": "hibernate",
       "name": "hibernate-reactive",
-      "stars": 472,
+      "stars": 473,
       "icon": "https://avatars.githubusercontent.com/u/348262?v\u003d4",
-      "link": "https://github.com/hibernate/hibernate-reactive/blob/122d4fcbe9f9a3ccc440ff33eceb1c37cab9345a/jbang-catalog.json",
+      "link": "https://github.com/hibernate/hibernate-reactive/blob/ca8e782568debde45460a203b90fe83455e7fee8/jbang-catalog.json",
       "aliases": [
         {
           "a": "example",
@@ -620,12 +625,12 @@
       "name": "boot-ui",
       "stars": 362,
       "icon": "https://avatars.githubusercontent.com/u/316835?v\u003d4",
-      "link": "https://github.com/jdubois/boot-ui/blob/aeb40b120518cdef8ba2c207b419e1fc97b3c7fd/jbang-catalog.json",
+      "link": "https://github.com/jdubois/boot-ui/blob/cfd156ae4ab4eb555d75d14abe9606fb6028a11f/jbang-catalog.json",
       "aliases": [
         {
           "a": "bootui",
           "d": "\u003cp\u003eAsk a running Spring Boot or Quarkus application a question. One command per BootUI MCP tool.\u003c/p\u003e\n",
-          "s": "com.julien-dubois.bootui:bootui-cli:2.7.0:all",
+          "s": "com.julien-dubois.bootui:bootui-cli:2.8.0:all",
           "c": "bootui@jdubois/boot-ui"
         }
       ],
@@ -702,7 +707,7 @@
       "name": "quarkus-roq",
       "stars": 163,
       "icon": "https://avatars.githubusercontent.com/u/69191779?v\u003d4",
-      "link": "https://github.com/quarkiverse/quarkus-roq/blob/6bd2af6c7aa1e0cdedc945b0cc0e60e4aac8317c/jbang-catalog.json",
+      "link": "https://github.com/quarkiverse/quarkus-roq/blob/f08d941a9f3826a99c979006cd982fe648e562c6/jbang-catalog.json",
       "aliases": [
         {
           "a": "roq",
@@ -868,9 +873,9 @@
     {
       "owner": "Sanne",
       "name": "incus-spawn",
-      "stars": 74,
+      "stars": 76,
       "icon": "https://avatars.githubusercontent.com/u/42573?v\u003d4",
-      "link": "https://github.com/Sanne/incus-spawn/blob/51e3eeff02dbd8119bc6d58c687bcc753005df3e/jbang-catalog.json",
+      "link": "https://github.com/Sanne/incus-spawn/blob/d5c5b30fd2f427ffb23bd1d636ebb20452fd7ae4/jbang-catalog.json",
       "aliases": [
         {
           "a": "isx",
@@ -1177,7 +1182,7 @@
       "name": "wanaku-barn",
       "stars": 47,
       "icon": "https://avatars.githubusercontent.com/u/200620763?v\u003d4",
-      "link": "https://github.com/wanaku-ai/wanaku-barn/blob/0ff12d043dbf6a99f1a507fd6707f9752c1695fe/jbang-catalog.json",
+      "link": "https://github.com/wanaku-ai/wanaku-barn/blob/a864dd8ac94c7c9a06b85fd7a25ec73058fe4a83/jbang-catalog.json",
       "aliases": [
         {
           "a": "wanaku",
@@ -1724,7 +1729,7 @@
     {
       "owner": "limn-toolkit",
       "name": "limn-toolkit",
-      "stars": 18,
+      "stars": 17,
       "icon": "https://avatars.githubusercontent.com/u/313112530?v\u003d4",
       "link": "https://github.com/limn-toolkit/limn-toolkit/blob/d61ae3b65896d71cb664079f6054721150f2dce6/jbang-catalog.json",
       "aliases": [
@@ -1778,12 +1783,12 @@
       "name": "drivine4j",
       "stars": 16,
       "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
-      "link": "https://github.com/liberation-data/drivine4j/blob/a7ac85486254d54df8d8f9476d3b1888148d3362/jbang-catalog.json",
+      "link": "https://github.com/liberation-data/drivine4j/blob/76dc78aa2e864e220e50447c4d3288d9cedfcfb6/jbang-catalog.json",
       "aliases": [
         {
           "a": "drivine",
           "d": "\u003cp\u003eThe drivine command line: Cypher from your shell, on Neo4j, Memgraph, FalkorDB, Postgres, Oracle and SQLite. \u003ca rel\u003d\"nofollow\" href\u003d\"https://drivine.org\"\u003ehttps://drivine.org\u003c/a\u003e\u003c/p\u003e\n",
-          "s": "org.drivine:drivine4j-cli:11.0.0",
+          "s": "org.drivine:drivine4j-cli:12.0.0",
           "c": "drivine@liberation-data/drivine4j"
         }
       ],
@@ -1825,7 +1830,7 @@
       "name": "jbang.dev",
       "stars": 14,
       "icon": "https://avatars.githubusercontent.com/u/60074102?v\u003d4",
-      "link": "https://github.com/jbangdev/jbang.dev/blob/d620bd3aa4eeaf659fd78faaa6797d00b097d53b/public/jbang-catalog.json",
+      "link": "https://github.com/jbangdev/jbang.dev/blob/ee25d9b7ab0e15abd883726d82955bc58a44e7cc/public/jbang-catalog.json",
       "aliases": [
         {
           "a": "main",
@@ -1949,7 +1954,7 @@
       "name": "graalpy-extensions",
       "stars": 11,
       "icon": "https://avatars.githubusercontent.com/u/4430336?v\u003d4",
-      "link": "https://github.com/oracle/graalpy-extensions/blob/805f2aa1dff077c9d6b2c0fdb1b9f95b607647bc/jbang-catalog.json",
+      "link": "https://github.com/oracle/graalpy-extensions/blob/66968394d3d70348ec62799ae824f040505a411f/jbang-catalog.json",
       "aliases": [
         {
           "a": "hello",
@@ -2024,7 +2029,7 @@
       "name": "jskills",
       "stars": 10,
       "icon": "https://avatars.githubusercontent.com/u/54129?v\u003d4",
-      "link": "https://github.com/maxandersen/jskills/blob/aa04f51effb66f0d839dc8ddba56aaf68e933c3a/jbang-catalog.json",
+      "link": "https://github.com/maxandersen/jskills/blob/6cc155789003a862ed1f46b26c96cc3c03bd7b8e/jbang-catalog.json",
       "aliases": [
         {
           "a": "skills",
@@ -2752,7 +2757,7 @@
       "name": "jbang-catalog",
       "stars": 4,
       "icon": "https://avatars.githubusercontent.com/u/11964329?v\u003d4",
-      "link": "https://github.com/debezium/jbang-catalog/blob/29db15b683963370f65ba85aef453b8b711ddb0e/jbang-catalog.json",
+      "link": "https://github.com/debezium/jbang-catalog/blob/93107e4588aaba4b48c0bf2d1ed40d8bcf5ff55b/jbang-catalog.json",
       "aliases": [
         {
           "a": "debezium",
@@ -2793,7 +2798,7 @@
       "name": "camel-kit",
       "stars": 4,
       "icon": "https://avatars.githubusercontent.com/u/47359?v\u003d4",
-      "link": "https://github.com/apache/camel-kit/blob/3649aa99870b767eefd2166432ca45ca2ff2da5b/jbang-catalog.json",
+      "link": "https://github.com/apache/camel-kit/blob/92b09c97b6955a9d4d04648f82531f7a7f0a8cca/jbang-catalog.json",
       "aliases": [
         {
           "a": "camel-kit",
@@ -2837,64 +2842,6 @@
       "templates": []
     },
     {
-      "owner": "liberation-data",
-      "name": "fornax4j",
-      "stars": 4,
-      "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
-      "link": "https://github.com/liberation-data/fornax4j/blob/67bb81945ac312c6ae4e0918f02ecb18c47e78e3/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "fornax",
-          "d": "\u003cp\u003eFornax: open models in-process on your GPU, from Java. jbang fornax@fornax4j chat qwen3-4b; also image, song, speak, transcribe, see, pull, list, server\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.1",
-          "c": "fornax@liberation-data/fornax4j"
-        },
-        {
-          "a": "chat",
-          "d": "\u003cp\u003eChat with a language model, downloaded on first use: jbang chat@fornax4j qwen3-4b [\u0026quot;prompt\u0026quot;]\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.1",
-          "c": "chat@liberation-data/fornax4j"
-        },
-        {
-          "a": "image",
-          "d": "\u003cp\u003eDraw an image: jbang image@fornax4j flux2-klein \u0026quot;a red fox in the snow\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.1",
-          "c": "image@liberation-data/fornax4j"
-        },
-        {
-          "a": "song",
-          "d": "\u003cp\u003eMake a song: jbang song@fornax4j ace-step-turbo \u0026quot;a folk song about rain\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.1",
-          "c": "song@liberation-data/fornax4j"
-        },
-        {
-          "a": "speak",
-          "d": "\u003cp\u003eText to speech with Kokoro: jbang speak@fornax4j \u0026quot;Hello from Fornax\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.1",
-          "c": "speak@liberation-data/fornax4j"
-        },
-        {
-          "a": "transcribe",
-          "d": "\u003cp\u003eSpeech to text with Whisper: jbang transcribe@fornax4j talk.wav\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.1",
-          "c": "transcribe@liberation-data/fornax4j"
-        },
-        {
-          "a": "see",
-          "d": "\u003cp\u003eAsk a vision model about an image: jbang see@fornax4j qwen3-vl-4b photo.jpg\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.1",
-          "c": "see@liberation-data/fornax4j"
-        },
-        {
-          "a": "server",
-          "d": "\u003cp\u003eAn OpenAI-compatible HTTP API over Fornax\u0027s models: jbang server@fornax4j\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.1",
-          "c": "server@liberation-data/fornax4j"
-        }
-      ],
-      "templates": []
-    },
-    {
       "owner": "donvito",
       "name": "camel-flow",
       "stars": 4,
@@ -2906,6 +2853,64 @@
           "d": "\u003cp\u003eCamelFlow: a viewer for Apache Camel YAML routes that shows how they connect as a diagram\u003c/p\u003e\n",
           "s": "https://github.com/donvito/camel-flow/releases/latest/download/camelflow.jar",
           "c": "camelflow@donvito/camel-flow"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "liberation-data",
+      "name": "fornax4j",
+      "stars": 4,
+      "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
+      "link": "https://github.com/liberation-data/fornax4j/blob/72c949215694459b62cb169683543e3147804f98/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "fornax",
+          "d": "\u003cp\u003eFornax: open models in-process on your GPU, from Java. jbang fornax@fornax4j chat qwen3-4b; also image, song, speak, transcribe, see, pull, list, server\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.2",
+          "c": "fornax@liberation-data/fornax4j"
+        },
+        {
+          "a": "chat",
+          "d": "\u003cp\u003eChat with a language model, downloaded on first use: jbang chat@fornax4j qwen3-4b [\u0026quot;prompt\u0026quot;]\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.2",
+          "c": "chat@liberation-data/fornax4j"
+        },
+        {
+          "a": "image",
+          "d": "\u003cp\u003eDraw an image: jbang image@fornax4j flux2-klein \u0026quot;a red fox in the snow\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.2",
+          "c": "image@liberation-data/fornax4j"
+        },
+        {
+          "a": "song",
+          "d": "\u003cp\u003eMake a song: jbang song@fornax4j ace-step-turbo \u0026quot;a folk song about rain\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.2",
+          "c": "song@liberation-data/fornax4j"
+        },
+        {
+          "a": "speak",
+          "d": "\u003cp\u003eText to speech with Kokoro: jbang speak@fornax4j \u0026quot;Hello from Fornax\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.2",
+          "c": "speak@liberation-data/fornax4j"
+        },
+        {
+          "a": "transcribe",
+          "d": "\u003cp\u003eSpeech to text with Whisper: jbang transcribe@fornax4j talk.wav\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.2",
+          "c": "transcribe@liberation-data/fornax4j"
+        },
+        {
+          "a": "see",
+          "d": "\u003cp\u003eAsk a vision model about an image: jbang see@fornax4j qwen3-vl-4b photo.jpg\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.2",
+          "c": "see@liberation-data/fornax4j"
+        },
+        {
+          "a": "server",
+          "d": "\u003cp\u003eAn OpenAI-compatible HTTP API over Fornax\u0027s models: jbang server@fornax4j\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.2",
+          "c": "server@liberation-data/fornax4j"
         }
       ],
       "templates": []
@@ -2973,7 +2978,7 @@
       "name": "logaperture",
       "stars": 3,
       "icon": "https://avatars.githubusercontent.com/u/6036847?v\u003d4",
-      "link": "https://github.com/ddeuchert/logaperture/blob/ec90865ba658438b965523df1ace2b1949ec3579/jbang-catalog.json",
+      "link": "https://github.com/ddeuchert/logaperture/blob/b5515e1dcd4a2551ae21b63cd5af0f25c2eb785d/jbang-catalog.json",
       "aliases": [
         {
           "a": "logctl",
@@ -3549,6 +3554,53 @@
       "templates": []
     },
     {
+      "owner": "parttimenerd",
+      "name": "jhserr",
+      "stars": 2,
+      "icon": "https://avatars.githubusercontent.com/u/490655?v\u003d4",
+      "link": "https://github.com/parttimenerd/jhserr/blob/259f471b9f9cd965590a2c1f3b0fca5191f455d8/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "jhserr",
+          "s": "https://github.com/parttimenerd/jhserr/releases/download/v0.2.0/jhserr.jar",
+          "c": "jhserr@parttimenerd/jhserr"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "atunko-dev",
+      "name": "atunko",
+      "stars": 2,
+      "icon": "https://avatars.githubusercontent.com/u/264616968?v\u003d4",
+      "link": "https://github.com/atunko-dev/atunko/blob/d2d5cf93fd3cb50b76be97219f268e94a327999a/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "atunko",
+          "d": "\u003cp\u003eatunko — TUI + CLI for OpenRewrite: browse, search, configure and run recipes\u003c/p\u003e\n",
+          "s": "https://github.com/atunko-dev/atunko/releases/download/snapshot/atunko.jar",
+          "c": "atunko@atunko-dev/atunko"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "Gardeone12",
+      "name": "GLogStore",
+      "stars": 2,
+      "icon": "https://avatars.githubusercontent.com/u/206459270?v\u003d4",
+      "link": "https://github.com/Gardeone12/GLogStore/blob/b12044f087d918c0d618c60656f2565ecc7637bd/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "glog",
+          "d": "\u003cp\u003eGlog CLI\u003c/p\u003e\n",
+          "s": "io.github.gardeone12:glog-cli:0.2.0",
+          "c": "glog@Gardeone12/GLogStore"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "mkouba",
       "name": "jasolo",
       "stars": 2,
@@ -3738,37 +3790,6 @@
           "d": "\u003cp\u003eJGen: blueprint-driven code generator for Chenile and beyond (\u003ca rel\u003d\"nofollow\" href\u003d\"https://jgen.chenile.org\"\u003ehttps://jgen.chenile.org\u003c/a\u003e)\u003c/p\u003e\n",
           "s": "https://github.com/rajakolluru/chenile-gen/releases/latest/download/jgen-cli.jar",
           "c": "jgen@rajakolluru/chenile-gen"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "parttimenerd",
-      "name": "jhserr",
-      "stars": 2,
-      "icon": "https://avatars.githubusercontent.com/u/490655?v\u003d4",
-      "link": "https://github.com/parttimenerd/jhserr/blob/259f471b9f9cd965590a2c1f3b0fca5191f455d8/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "jhserr",
-          "s": "https://github.com/parttimenerd/jhserr/releases/download/v0.2.0/jhserr.jar",
-          "c": "jhserr@parttimenerd/jhserr"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "atunko-dev",
-      "name": "atunko",
-      "stars": 2,
-      "icon": "https://avatars.githubusercontent.com/u/264616968?v\u003d4",
-      "link": "https://github.com/atunko-dev/atunko/blob/471a673cbf6a93ffd019061c1a8d78b69d794005/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "atunko",
-          "d": "\u003cp\u003eatunko — TUI + CLI for OpenRewrite: browse, search, configure and run recipes\u003c/p\u003e\n",
-          "s": "https://github.com/atunko-dev/atunko/releases/download/snapshot/atunko.jar",
-          "c": "atunko@atunko-dev/atunko"
         }
       ],
       "templates": []
@@ -4012,7 +4033,7 @@
       "name": "fotorenamer",
       "stars": 1,
       "icon": "https://avatars.githubusercontent.com/u/1323134?v\u003d4",
-      "link": "https://github.com/ottlinger/fotorenamer/blob/d1758c5499021ae805654e02355c2f0b3d326750/jbang-catalog.json",
+      "link": "https://github.com/ottlinger/fotorenamer/blob/d6dd0a92344e4c89d713871466104f663b0f478a/jbang-catalog.json",
       "aliases": [
         {
           "a": "fotorenamer",
@@ -4050,22 +4071,6 @@
           "a": "tabula",
           "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
           "c": "tabula@neolegal-fr/tabula-java"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "symentispl",
-      "name": "roadrunner",
-      "stars": 1,
-      "icon": "https://avatars.githubusercontent.com/u/36197812?v\u003d4",
-      "link": "https://github.com/symentispl/roadrunner/blob/c6b0f69dcc8cb36aae419ea062cdd2cd7aa44ddf/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "roadrunner",
-          "d": "\u003cp\u003eA Java load generator built on virtual threads\u003c/p\u003e\n",
-          "s": "roadrunner.java",
-          "c": "roadrunner@symentispl/roadrunner"
         }
       ],
       "templates": []
@@ -4125,7 +4130,7 @@
       "name": "qraven",
       "stars": 1,
       "icon": "https://avatars.githubusercontent.com/u/179265?v\u003d4",
-      "link": "https://github.com/FroMage/qraven/blob/392e44783ff7980e86268cf730fa6d9f73de2d31/jbang-catalog.json",
+      "link": "https://github.com/FroMage/qraven/blob/d191983127833cfb6176c2bdb7c6d411492b4b4f/jbang-catalog.json",
       "aliases": [
         {
           "a": "qraven",
@@ -4154,6 +4159,26 @@
           "d": "\u003cp\u003eWireMock and mock SSH server that simulates UAA, Cloud Foundry v3 API, and app SSH on ports 9090 and 2222\u003c/p\u003e\n",
           "s": "wiremock/MockServer.java",
           "c": "mock-server@garodriguezlp/cf-explorer"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "sombriks",
+      "name": "hello-javafx",
+      "stars": 1,
+      "icon": "https://avatars.githubusercontent.com/u/556695?v\u003d4",
+      "link": "https://github.com/sombriks/hello-javafx/blob/35c82eb2c40b3f8600e32e699a5c86fd1fc7f88c/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "runApp",
+          "s": "src/java/Project.java",
+          "c": "runApp@sombriks/hello-javafx"
+        },
+        {
+          "a": "testApp",
+          "s": "src/java/Project.java",
+          "c": "testApp@sombriks/hello-javafx"
         }
       ],
       "templates": []
@@ -4877,6 +4902,22 @@
       "templates": []
     },
     {
+      "owner": "symentispl",
+      "name": "roadrunner",
+      "stars": 1,
+      "icon": "https://avatars.githubusercontent.com/u/36197812?v\u003d4",
+      "link": "https://github.com/symentispl/roadrunner/blob/c6b0f69dcc8cb36aae419ea062cdd2cd7aa44ddf/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "roadrunner",
+          "d": "\u003cp\u003eA Java load generator built on virtual threads\u003c/p\u003e\n",
+          "s": "roadrunner.java",
+          "c": "roadrunner@symentispl/roadrunner"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "jOOQ",
       "name": "jbang-catalog",
       "stars": 1,
@@ -4987,6 +5028,22 @@
           "a": "diff-trial-java-11",
           "s": "difftrialjava11.java",
           "c": "diff-trial-java-11@jOOQ"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "gazolla",
+      "name": "MK8",
+      "stars": 1,
+      "icon": "https://avatars.githubusercontent.com/u/83936?v\u003d4",
+      "link": "https://github.com/gazolla/MK8/blob/4ec6889cac22513499e95d6c5d5dd0e689f6a04b/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "mk8",
+          "d": "\u003cp\u003eThe MK8 platform\u0027s command: start, dev, stop, health, report, inspect an application under projects/\u003c/p\u003e\n",
+          "s": "launcher/mk8.java",
+          "c": "mk8@gazolla/MK8"
         }
       ],
       "templates": []
@@ -5355,31 +5412,6 @@
       "templates": []
     },
     {
-      "owner": "Tirklee",
-      "name": "javatutorials",
-      "stars": 1,
-      "icon": "https://avatars.githubusercontent.com/u/16029644?v\u003d4",
-      "link": "https://github.com/Tirklee/javatutorials/blob/7edf38a5d5f6b30cd09d09a8a032bcc86136be58/jbang/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "hello",
-          "s": "hello.java",
-          "c": "hello@Tirklee/javatutorials~jbang"
-        },
-        {
-          "a": "hellocli",
-          "s": "hellocli.java",
-          "c": "hellocli@Tirklee/javatutorials~jbang"
-        },
-        {
-          "a": "jbangquarkus",
-          "s": "jbangquarkus.java",
-          "c": "jbangquarkus@Tirklee/javatutorials~jbang"
-        }
-      ],
-      "templates": []
-    },
-    {
       "owner": "HanSolo",
       "name": "jbang-catalog",
       "stars": 1,
@@ -5415,6 +5447,31 @@
           "a": "glucostatusfx",
           "s": "https://github.com/HanSolo/glucostatusfx/releases/download/17.0.57/GlucoStatusFX-17.0.61-linux-x64.jar",
           "c": "glucostatusfx@HanSolo"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "Tirklee",
+      "name": "javatutorials",
+      "stars": 1,
+      "icon": "https://avatars.githubusercontent.com/u/16029644?v\u003d4",
+      "link": "https://github.com/Tirklee/javatutorials/blob/7edf38a5d5f6b30cd09d09a8a032bcc86136be58/jbang/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "hello",
+          "s": "hello.java",
+          "c": "hello@Tirklee/javatutorials~jbang"
+        },
+        {
+          "a": "hellocli",
+          "s": "hellocli.java",
+          "c": "hellocli@Tirklee/javatutorials~jbang"
+        },
+        {
+          "a": "jbangquarkus",
+          "s": "jbangquarkus.java",
+          "c": "jbangquarkus@Tirklee/javatutorials~jbang"
         }
       ],
       "templates": []
@@ -5670,6 +5727,36 @@
       "templates": []
     },
     {
+      "owner": "bytemanproject",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/966402?v\u003d4",
+      "link": "https://github.com/bytemanproject/jbang-catalog/blob/d6c54683ad2564bc7ff9e72bafa256a8f68e9838/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "byteman",
+          "s": "org.jboss.byteman:byteman:RELEASE",
+          "c": "byteman@bytemanproject"
+        },
+        {
+          "a": "bmcheck",
+          "s": "org.jboss.byteman:byteman:RELEASE",
+          "c": "bmcheck@bytemanproject"
+        },
+        {
+          "a": "bminstall",
+          "s": "org.jboss.byteman:byteman-install:RELEASE",
+          "c": "bminstall@bytemanproject"
+        },
+        {
+          "a": "bmsubmit",
+          "s": "org.jboss.byteman:byteman-submit:RELEASE",
+          "c": "bmsubmit@bytemanproject"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "Ingvord",
       "name": "RxJTango",
       "stars": 0,
@@ -5805,7 +5892,7 @@
       "name": "core-utils",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/149853618?v\u003d4",
-      "link": "https://github.com/krm-demo/core-utils/blob/be1bbc61ebc400120f5d0e855403dbe1f2cde416/jbang-catalog.json",
+      "link": "https://github.com/krm-demo/core-utils/blob/e0ccbb3fe7db416338ad2705e00d6c52232d1857/jbang-catalog.json",
       "aliases": [
         {
           "a": "th-tool",
@@ -6205,7 +6292,7 @@
       "name": "onecx-guardrail",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/110223126?v\u003d4",
-      "link": "https://github.com/onecx/onecx-guardrail/blob/4731c19784a0182e5f2a5cd3c70d2e5b3f48db30/jbang-catalog.json",
+      "link": "https://github.com/onecx/onecx-guardrail/blob/58a8b198aaf3d1be21151ef368c5d44eecd094cc/jbang-catalog.json",
       "aliases": [
         {
           "a": "guardrail",
@@ -6683,76 +6770,6 @@
       "templates": []
     },
     {
-      "owner": "btraceio",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/16762720?v\u003d4",
-      "link": "https://github.com/btraceio/jbang-catalog/blob/15a03f1a109943a183c79680c953bae724d224cd/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "jafar-shell",
-          "d": "\u003cp\u003eJafar Shell: interactive and scripted analysis of JFR recordings, heap dumps (HPROF) and pprof/OTLP profiles; latest release\u003c/p\u003e\n",
-          "s": "io.btrace:jafar-shell:0.30.0",
-          "c": "jafar-shell@btraceio"
-        },
-        {
-          "a": "jafar-shell-latest",
-          "d": "\u003cp\u003eJafar Shell, latest development snapshot\u003c/p\u003e\n",
-          "s": "jafar-shell-latest.java",
-          "c": "jafar-shell-latest@btraceio"
-        },
-        {
-          "a": "jfr-shell",
-          "d": "\u003cp\u003eLegacy JFR-only jfr-shell command line (use jafar-shell for heap dumps and profiles)\u003c/p\u003e\n",
-          "s": "jafar-shell.java",
-          "c": "jfr-shell@btraceio"
-        },
-        {
-          "a": "jafar-mcp",
-          "d": "\u003cp\u003eJafar MCP server for AI agents: JFR recordings, heap dumps, pprof and OTLP profiles; latest release\u003c/p\u003e\n",
-          "s": "io.btrace:jafar-mcp:0.31.0",
-          "c": "jafar-mcp@btraceio"
-        },
-        {
-          "a": "jfr-mcp",
-          "d": "\u003cp\u003eFormer name of jafar-mcp (the Jafar MCP server), kept for existing setups; latest release\u003c/p\u003e\n",
-          "s": "io.btrace:jafar-mcp:0.31.0",
-          "c": "jfr-mcp@btraceio"
-        },
-        {
-          "a": "jafar-mcp-latest",
-          "d": "\u003cp\u003eJafar MCP server, latest development snapshot\u003c/p\u003e\n",
-          "s": "jafar-mcp-latest.java",
-          "c": "jafar-mcp-latest@btraceio"
-        },
-        {
-          "a": "jfr-mcp-latest",
-          "d": "\u003cp\u003eFormer name of jafar-mcp-latest, kept for existing setups; latest development snapshot\u003c/p\u003e\n",
-          "s": "jafar-mcp-latest.java",
-          "c": "jfr-mcp-latest@btraceio"
-        },
-        {
-          "a": "jafar-tools-latest",
-          "d": "\u003cp\u003ejafar-tools launcher (jfr2pprof, scrub, ...), latest development version\u003c/p\u003e\n",
-          "s": "jafar-tools-latest.java",
-          "c": "jafar-tools-latest@btraceio"
-        },
-        {
-          "a": "btrace",
-          "d": "\u003cp\u003eBTrace client launcher\u003c/p\u003e\n",
-          "s": "btrace.java",
-          "c": "btrace@btraceio"
-        },
-        {
-          "a": "btrace-latest",
-          "d": "\u003cp\u003eBTrace client launcher (latest snapshot)\u003c/p\u003e\n",
-          "s": "btrace-latest.java",
-          "c": "btrace-latest@btraceio"
-        }
-      ],
-      "templates": []
-    },
-    {
       "owner": "pluto-han",
       "name": "Server-Monitor-TUI",
       "stars": 0,
@@ -6838,26 +6855,6 @@
           "d": "\u003cp\u003eWeekly GitHub status email generator using Claude Code\u003c/p\u003e\n",
           "s": "WeeklyStatus.java",
           "c": "weekly-status@phillip-kruger/weekly-github-status"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "sombriks",
-      "name": "hello-javafx",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/556695?v\u003d4",
-      "link": "https://github.com/sombriks/hello-javafx/blob/35c82eb2c40b3f8600e32e699a5c86fd1fc7f88c/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "runApp",
-          "s": "src/java/Project.java",
-          "c": "runApp@sombriks/hello-javafx"
-        },
-        {
-          "a": "testApp",
-          "s": "src/java/Project.java",
-          "c": "testApp@sombriks/hello-javafx"
         }
       ],
       "templates": []
@@ -6976,12 +6973,70 @@
       "templates": []
     },
     {
+      "owner": "jduchateau",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/34192845?v\u003d4",
+      "link": "https://github.com/jduchateau/jbang-catalog/blob/b671a1cf9cd71b0e5fab838c2df887da9fd32ff9/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "burp",
+          "d": "\u003cp\u003eA Basic and Unassuming RML Processor (BURP) with RML Execution Report (RER) error handling\u003c/p\u003e\n",
+          "s": "burp.java",
+          "c": "burp@jduchateau"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "karatelabs",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/91312095?v\u003d4",
+      "link": "https://github.com/karatelabs/jbang-catalog/blob/63a7884565eb689f6022407185d5d68d052d8e5e/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "karate",
+          "s": "io.karatelabs:karate-core:1.5.2:all",
+          "c": "karate@karatelabs"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "rnett",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/32281897?v\u003d4",
+      "link": "https://github.com/rnett/jbang-catalog/blob/659471b82bd7e81337a8fa687e4153b51b14aab7/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "gradle-mcp",
+          "d": "\u003cp\u003eA MCP server for Gradle.\u003c/p\u003e\n",
+          "s": "dev.rnett.gradle-mcp:gradle-mcp:+",
+          "c": "gradle-mcp@rnett"
+        },
+        {
+          "a": "gradle-mcp-snapshot",
+          "d": "\u003cp\u003eA MCP server for Gradle (Snapshot).\u003c/p\u003e\n",
+          "s": "dev.rnett.gradle-mcp:gradle-mcp:+",
+          "c": "gradle-mcp-snapshot@rnett"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "wfouche",
       "name": "jbang-catalog",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/13682850?v\u003d4",
-      "link": "https://github.com/wfouche/jbang-catalog/blob/aa5ac4dd97f8550b71c6d239415926e496ef173e/jbang-catalog.json",
+      "link": "https://github.com/wfouche/jbang-catalog/blob/aa5ac4dd97f8550b71c6d239415926e496ef173e/apps/hello/1.0.1/jbang-catalog.json",
       "aliases": [
+        {
+          "a": "hello",
+          "s": "src/hello.java",
+          "c": "hello@wfouche~apps/hello/1.0.1"
+        },
         {
           "a": "asciidoc",
           "s": "src/asciidoc.java",
@@ -7146,11 +7201,6 @@
           "c": "camel-dev@wfouche"
         },
         {
-          "a": "hello",
-          "s": "src/hello.java",
-          "c": "hello@wfouche~apps/hello/1.0.1"
-        },
-        {
           "a": "testapp2",
           "s": "io/tulip/App.java",
           "c": "testapp2@wfouche~testapp2"
@@ -7179,74 +7229,6 @@
       "templates": []
     },
     {
-      "owner": "jduchateau",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/34192845?v\u003d4",
-      "link": "https://github.com/jduchateau/jbang-catalog/blob/b671a1cf9cd71b0e5fab838c2df887da9fd32ff9/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "burp",
-          "d": "\u003cp\u003eA Basic and Unassuming RML Processor (BURP) with RML Execution Report (RER) error handling\u003c/p\u003e\n",
-          "s": "burp.java",
-          "c": "burp@jduchateau"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "arihantjain124",
-      "name": "PDF_Parser",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/14129747?v\u003d4",
-      "link": "https://github.com/arihantjain124/PDF_Parser/blob/ad3004be5c3e0329ad727f2ef960225afc1fd734/tabula-java-1.0.5/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "tabula",
-          "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
-          "c": "tabula@arihantjain124/PDF_Parser~tabula-java-1.0.5"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "karatelabs",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/91312095?v\u003d4",
-      "link": "https://github.com/karatelabs/jbang-catalog/blob/63a7884565eb689f6022407185d5d68d052d8e5e/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "karate",
-          "s": "io.karatelabs:karate-core:1.5.2:all",
-          "c": "karate@karatelabs"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "rnett",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/32281897?v\u003d4",
-      "link": "https://github.com/rnett/jbang-catalog/blob/659471b82bd7e81337a8fa687e4153b51b14aab7/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "gradle-mcp",
-          "d": "\u003cp\u003eA MCP server for Gradle.\u003c/p\u003e\n",
-          "s": "dev.rnett.gradle-mcp:gradle-mcp:+",
-          "c": "gradle-mcp@rnett"
-        },
-        {
-          "a": "gradle-mcp-snapshot",
-          "d": "\u003cp\u003eA MCP server for Gradle (Snapshot).\u003c/p\u003e\n",
-          "s": "dev.rnett.gradle-mcp:gradle-mcp:+",
-          "c": "gradle-mcp-snapshot@rnett"
-        }
-      ],
-      "templates": []
-    },
-    {
       "owner": "yaodahua",
       "name": "fuxian_ChatTester",
       "stars": 0,
@@ -7261,17 +7243,17 @@
         {
           "a": "tabula",
           "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
-          "c": "tabula@yaodahua/fuxian_ChatTester~CoverageCal/ProjectResult/ChatTester/tabulapdf_tabula-java"
-        },
-        {
-          "a": "tabula",
-          "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
           "c": "tabula@yaodahua/fuxian_ChatTester~Repos/tabulapdf_tabula-java"
         },
         {
           "a": "tabula",
           "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
           "c": "tabula@yaodahua/fuxian_ChatTester~CoverageCal/repos/tabulapdf_tabula-java"
+        },
+        {
+          "a": "tabula",
+          "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
+          "c": "tabula@yaodahua/fuxian_ChatTester~CoverageCal/ProjectResult/ChatTester/tabulapdf_tabula-java"
         }
       ],
       "templates": []
@@ -7291,17 +7273,17 @@
         {
           "a": "tabula",
           "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
-          "c": "tabula@minhnq182012/chattest~CoverageCal/ProjectResult/ChatTester/tabulapdf_tabula-java"
-        },
-        {
-          "a": "tabula",
-          "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
           "c": "tabula@minhnq182012/chattest~Repos/tabulapdf_tabula-java"
         },
         {
           "a": "tabula",
           "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
           "c": "tabula@minhnq182012/chattest~CoverageCal/repos/tabulapdf_tabula-java"
+        },
+        {
+          "a": "tabula",
+          "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
+          "c": "tabula@minhnq182012/chattest~CoverageCal/ProjectResult/ChatTester/tabulapdf_tabula-java"
         }
       ],
       "templates": []
@@ -7324,36 +7306,6 @@
           "d": "\u003cp\u003eGenerate a Java class holding a dictionary of CWE ID -\u0026gt; CWE Name mappings\u003c/p\u003e\n",
           "s": "GenerateCweDictionary.java",
           "c": "gen-cwe-dict@DependencyTrack"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "bytemanproject",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/966402?v\u003d4",
-      "link": "https://github.com/bytemanproject/jbang-catalog/blob/d6c54683ad2564bc7ff9e72bafa256a8f68e9838/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "byteman",
-          "s": "org.jboss.byteman:byteman:RELEASE",
-          "c": "byteman@bytemanproject"
-        },
-        {
-          "a": "bmcheck",
-          "s": "org.jboss.byteman:byteman:RELEASE",
-          "c": "bmcheck@bytemanproject"
-        },
-        {
-          "a": "bminstall",
-          "s": "org.jboss.byteman:byteman-install:RELEASE",
-          "c": "bminstall@bytemanproject"
-        },
-        {
-          "a": "bmsubmit",
-          "s": "org.jboss.byteman:byteman-submit:RELEASE",
-          "c": "bmsubmit@bytemanproject"
         }
       ],
       "templates": []
@@ -7521,7 +7473,7 @@
       "name": "FGU_MCP_Server",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/8014692?v\u003d4",
-      "link": "https://github.com/rmcdouga/FGU_MCP_Server/blob/09429d991963ddba1c2dcdf8f04ec8c66648a3e4/jbang-catalog.json",
+      "link": "https://github.com/rmcdouga/FGU_MCP_Server/blob/9f6405eac044d2582da5f8888432065946d692d9/jbang-catalog.json",
       "aliases": [
         {
           "a": "fgu_mcp_server",
@@ -8173,11 +8125,81 @@
       ]
     },
     {
+      "owner": "btraceio",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/16762720?v\u003d4",
+      "link": "https://github.com/btraceio/jbang-catalog/blob/f5908d3635a97df092678e1ec370763fec7aa6fb/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "jafar-shell",
+          "d": "\u003cp\u003eJafar Shell: interactive and scripted analysis of JFR recordings, heap dumps (HPROF) and pprof/OTLP profiles; latest release\u003c/p\u003e\n",
+          "s": "io.btrace:jafar-shell:0.31.0",
+          "c": "jafar-shell@btraceio"
+        },
+        {
+          "a": "jafar-shell-latest",
+          "d": "\u003cp\u003eJafar Shell, latest development snapshot\u003c/p\u003e\n",
+          "s": "jafar-shell-latest.java",
+          "c": "jafar-shell-latest@btraceio"
+        },
+        {
+          "a": "jfr-shell",
+          "d": "\u003cp\u003eLegacy JFR-only jfr-shell command line (use jafar-shell for heap dumps and profiles)\u003c/p\u003e\n",
+          "s": "jafar-shell.java",
+          "c": "jfr-shell@btraceio"
+        },
+        {
+          "a": "jafar-mcp",
+          "d": "\u003cp\u003eJafar MCP server for AI agents: JFR recordings, heap dumps, pprof and OTLP profiles; latest release\u003c/p\u003e\n",
+          "s": "io.btrace:jafar-mcp:0.32.0",
+          "c": "jafar-mcp@btraceio"
+        },
+        {
+          "a": "jfr-mcp",
+          "d": "\u003cp\u003eFormer name of jafar-mcp (the Jafar MCP server), kept for existing setups; latest release\u003c/p\u003e\n",
+          "s": "io.btrace:jafar-mcp:0.32.0",
+          "c": "jfr-mcp@btraceio"
+        },
+        {
+          "a": "jafar-mcp-latest",
+          "d": "\u003cp\u003eJafar MCP server, latest development snapshot\u003c/p\u003e\n",
+          "s": "jafar-mcp-latest.java",
+          "c": "jafar-mcp-latest@btraceio"
+        },
+        {
+          "a": "jfr-mcp-latest",
+          "d": "\u003cp\u003eFormer name of jafar-mcp-latest, kept for existing setups; latest development snapshot\u003c/p\u003e\n",
+          "s": "jafar-mcp-latest.java",
+          "c": "jfr-mcp-latest@btraceio"
+        },
+        {
+          "a": "jafar-tools-latest",
+          "d": "\u003cp\u003ejafar-tools launcher (jfr2pprof, scrub, ...), latest development version\u003c/p\u003e\n",
+          "s": "jafar-tools-latest.java",
+          "c": "jafar-tools-latest@btraceio"
+        },
+        {
+          "a": "btrace",
+          "d": "\u003cp\u003eBTrace client launcher\u003c/p\u003e\n",
+          "s": "btrace.java",
+          "c": "btrace@btraceio"
+        },
+        {
+          "a": "btrace-latest",
+          "d": "\u003cp\u003eBTrace client launcher (latest snapshot)\u003c/p\u003e\n",
+          "s": "btrace-latest.java",
+          "c": "btrace-latest@btraceio"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "asciidoctor",
       "name": "jbang-catalog",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/3137042?v\u003d4",
-      "link": "https://github.com/asciidoctor/jbang-catalog/blob/5262d98507127a92b1d8f12a8e1713413f47eb5f/jbang-catalog.json",
+      "link": "https://github.com/asciidoctor/jbang-catalog/blob/bad8718de1357b252d8c690ef8f52c106f166e68/jbang-catalog.json",
       "aliases": [
         {
           "a": "asciidoctorj",
@@ -8534,32 +8556,32 @@
       "templates": []
     },
     {
-      "owner": "ParapluOU",
-      "name": "formhandle-sdk",
+      "owner": "jbanghub",
+      "name": "libgdx",
       "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/175750835?v\u003d4",
-      "link": "https://github.com/ParapluOU/formhandle-sdk/blob/d732b64d0af1f0477d30bfadcb72bbfe7c1da9b1/java/jbang-catalog.json",
+      "icon": "https://avatars.githubusercontent.com/u/156902772?v\u003d4",
+      "link": "https://github.com/jbanghub/libgdx/blob/98c7a4612c5a4fbb7f71abe93ad6c69772840d63/jbang-catalog.json",
       "aliases": [
         {
-          "a": "formhandle",
-          "d": "\u003cp\u003eCLI for FormHandle — form submissions as email\u003c/p\u003e\n",
-          "s": "src/main/java/dev/formhandle/cli/Main.java",
-          "c": "formhandle@ParapluOU/formhandle-sdk~java"
+          "a": "gdx-liftoff",
+          "s": "https://github.com/libgdx/gdx-liftoff/releases/download/v1.12.1.17/gdx-liftoff-1.12.1.17.jar",
+          "c": "gdx-liftoff@jbanghub/libgdx"
         }
       ],
       "templates": []
     },
     {
-      "owner": "gomezrondon",
-      "name": "spring-in-container",
+      "owner": "garodriguezlp",
+      "name": "pgcheck",
       "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/27861160?v\u003d4",
-      "link": "https://github.com/gomezrondon/spring-in-container/blob/546df82c9b5bd1159c9866101c79a2fd5d3b1388/script/jbang-catalog.json",
+      "icon": "https://avatars.githubusercontent.com/u/1432287?v\u003d4",
+      "link": "https://github.com/garodriguezlp/pgcheck/blob/8e7d28a57706fcf0140c77f63c529e9f5b9a8372/jbang-catalog.json",
       "aliases": [
         {
-          "a": "cleanyaml",
-          "s": "jscript.java",
-          "c": "cleanyaml@gomezrondon/spring-in-container~script"
+          "a": "pgcheck",
+          "d": "\u003cp\u003eOne-shot PostgreSQL executor for LLM agents\u003c/p\u003e\n",
+          "s": "pgcheck.java",
+          "c": "pgcheck@garodriguezlp/pgcheck"
         }
       ],
       "templates": []
@@ -8599,23 +8621,16 @@
       "templates": []
     },
     {
-      "owner": "jlengrand",
-      "name": "jbang-catalog",
+      "owner": "arihantjain124",
+      "name": "PDF_Parser",
       "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/921666?v\u003d4",
-      "link": "https://github.com/jlengrand/jbang-catalog/blob/20a69fcc6aa072afa05c23ca478693ccf367b382/jbang-catalog.json",
+      "icon": "https://avatars.githubusercontent.com/u/14129747?v\u003d4",
+      "link": "https://github.com/arihantjain124/PDF_Parser/blob/ad3004be5c3e0329ad727f2ef960225afc1fd734/tabula-java-1.0.5/jbang-catalog.json",
       "aliases": [
         {
-          "a": "app-snapshot",
-          "d": "\u003cp\u003ehelidon-quickstart-se\u003c/p\u003e\n",
-          "s": "app_snapshot.java",
-          "c": "app-snapshot@jlengrand"
-        },
-        {
-          "a": "helidon-quickstart-se-snapshot",
-          "d": "\u003cp\u003ehelidon-quickstart-se\u003c/p\u003e\n",
-          "s": "helidon_quickstart_se_snapshot.java",
-          "c": "helidon-quickstart-se-snapshot@jlengrand"
+          "a": "tabula",
+          "s": "https://github.com/tabulapdf/tabula-java/releases/download/v1.0.4/tabula-1.0.4-jar-with-dependencies.jar",
+          "c": "tabula@arihantjain124/PDF_Parser~tabula-java-1.0.5"
         }
       ],
       "templates": []
@@ -8662,21 +8677,6 @@
           "a": "karate-grpcurl",
           "s": "karate-grpcurl-fatjar.jar",
           "c": "karate-grpcurl@SemonCat/karate-grpcurl"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "pdudits",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/1588543?v\u003d4",
-      "link": "https://github.com/pdudits/jbang-catalog/blob/208cfca0c538d112def65d6d716b6512455e45a6/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "bunana",
-          "s": "bunana.java",
-          "c": "bunana@pdudits"
         }
       ],
       "templates": []
@@ -8752,37 +8752,6 @@
           "a": "jbangquarkus",
           "s": "jbangquarkus.java",
           "c": "jbangquarkus@iotaplatforms/tutorials~jbang"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "jbanghub",
-      "name": "libgdx",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/156902772?v\u003d4",
-      "link": "https://github.com/jbanghub/libgdx/blob/98c7a4612c5a4fbb7f71abe93ad6c69772840d63/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "gdx-liftoff",
-          "s": "https://github.com/libgdx/gdx-liftoff/releases/download/v1.12.1.17/gdx-liftoff-1.12.1.17.jar",
-          "c": "gdx-liftoff@jbanghub/libgdx"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "garodriguezlp",
-      "name": "pgcheck",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/1432287?v\u003d4",
-      "link": "https://github.com/garodriguezlp/pgcheck/blob/8e7d28a57706fcf0140c77f63c529e9f5b9a8372/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "pgcheck",
-          "d": "\u003cp\u003eOne-shot PostgreSQL executor for LLM agents\u003c/p\u003e\n",
-          "s": "pgcheck.java",
-          "c": "pgcheck@garodriguezlp/pgcheck"
         }
       ],
       "templates": []
@@ -8866,6 +8835,37 @@
       "templates": []
     },
     {
+      "owner": "ParapluOU",
+      "name": "formhandle-sdk",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/175750835?v\u003d4",
+      "link": "https://github.com/ParapluOU/formhandle-sdk/blob/d732b64d0af1f0477d30bfadcb72bbfe7c1da9b1/java/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "formhandle",
+          "d": "\u003cp\u003eCLI for FormHandle — form submissions as email\u003c/p\u003e\n",
+          "s": "src/main/java/dev/formhandle/cli/Main.java",
+          "c": "formhandle@ParapluOU/formhandle-sdk~java"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "gomezrondon",
+      "name": "spring-in-container",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/27861160?v\u003d4",
+      "link": "https://github.com/gomezrondon/spring-in-container/blob/546df82c9b5bd1159c9866101c79a2fd5d3b1388/script/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "cleanyaml",
+          "s": "jscript.java",
+          "c": "cleanyaml@gomezrondon/spring-in-container~script"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "mthmulders",
       "name": "jbang-catalog",
       "stars": 0,
@@ -8899,6 +8899,43 @@
           "d": "\u003cp\u003eRelease projects quickly and easily with JReleaser\u003c/p\u003e\n",
           "s": "jreleaser_snapshot.java",
           "c": "jreleaser-snapshot@sormuras/jbang"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "jlengrand",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/921666?v\u003d4",
+      "link": "https://github.com/jlengrand/jbang-catalog/blob/20a69fcc6aa072afa05c23ca478693ccf367b382/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "app-snapshot",
+          "d": "\u003cp\u003ehelidon-quickstart-se\u003c/p\u003e\n",
+          "s": "app_snapshot.java",
+          "c": "app-snapshot@jlengrand"
+        },
+        {
+          "a": "helidon-quickstart-se-snapshot",
+          "d": "\u003cp\u003ehelidon-quickstart-se\u003c/p\u003e\n",
+          "s": "helidon_quickstart_se_snapshot.java",
+          "c": "helidon-quickstart-se-snapshot@jlengrand"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "pdudits",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/1588543?v\u003d4",
+      "link": "https://github.com/pdudits/jbang-catalog/blob/208cfca0c538d112def65d6d716b6512455e45a6/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "bunana",
+          "s": "bunana.java",
+          "c": "bunana@pdudits"
         }
       ],
       "templates": []
