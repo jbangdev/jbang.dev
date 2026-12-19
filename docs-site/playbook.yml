@@ -13,8 +13,8 @@ asciidoc:
 
 content:
   sources:
-    # Use this checkout so PR previews include changes to the docs hub and navigation.
-    - url: ..
+    # The leading ./ anchors this checkout to the playbook, not Maven's working directory.
+    - url: ./..
       branches: HEAD
       start_path: docs-site
     - url: https://github.com/jbangdev/jbang
