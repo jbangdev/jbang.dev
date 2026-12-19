@@ -5,9 +5,9 @@
     {
       "owner": "apple",
       "name": "pkl",
-      "stars": 11606,
+      "stars": 11608,
       "icon": "https://avatars.githubusercontent.com/u/10639145?v\u003d4",
-      "link": "https://github.com/apple/pkl/blob/f939b9170dcd916a7f88d0d17975948035e1263e/jbang-catalog.json",
+      "link": "https://github.com/apple/pkl/blob/c9de23dd6c375160732e87f30bb8b788181b3b52/jbang-catalog.json",
       "aliases": [
         {
           "a": "pkl",
@@ -115,9 +115,9 @@
     {
       "owner": "jbangdev",
       "name": "jbang",
-      "stars": 1889,
+      "stars": 1890,
       "icon": "https://avatars.githubusercontent.com/u/60074102?v\u003d4",
-      "link": "https://github.com/jbangdev/jbang/blob/1f646d560d877290d98b2563e7f804440acd3c8f/docs/modules/ROOT/examples/jbang-catalog.json",
+      "link": "https://github.com/jbangdev/jbang/blob/a0fe20ee86a542770104f17a97d09d473ebe4d1c/docs/modules/ROOT/examples/jbang-catalog.json",
       "aliases": [
         {
           "a": "jbang-fmt",
@@ -193,7 +193,7 @@
     {
       "owner": "tamboui",
       "name": "tamboui",
-      "stars": 709,
+      "stars": 710,
       "icon": "https://avatars.githubusercontent.com/u/251016663?v\u003d4",
       "link": "https://github.com/tamboui/tamboui/blob/d1d864ee565815d2804e1b565cdf9a77511d0dc6/jbang-catalog.json",
       "aliases": [
@@ -551,7 +551,7 @@
       "name": "citrus",
       "stars": 488,
       "icon": "https://avatars.githubusercontent.com/u/27848811?v\u003d4",
-      "link": "https://github.com/citrusframework/citrus/blob/f3e0776d3b91ae519b7c8710d9fcb2372c0b6700/jbang-catalog.json",
+      "link": "https://github.com/citrusframework/citrus/blob/f335057d1d527dc1c476fd344540b538829afc87/jbang-catalog.json",
       "aliases": [
         {
           "a": "citrus",
@@ -625,7 +625,7 @@
       "name": "boot-ui",
       "stars": 366,
       "icon": "https://avatars.githubusercontent.com/u/316835?v\u003d4",
-      "link": "https://github.com/jdubois/boot-ui/blob/9a803a615cb39422025d34b5000f57b8c3841099/jbang-catalog.json",
+      "link": "https://github.com/jdubois/boot-ui/blob/b734e287e148096e502b2c3a01578f79a02f97b0/jbang-catalog.json",
       "aliases": [
         {
           "a": "bootui",
@@ -641,7 +641,7 @@
       "name": "openfasttrace",
       "stars": 227,
       "icon": "https://avatars.githubusercontent.com/u/12786252?v\u003d4",
-      "link": "https://github.com/itsallcode/openfasttrace/blob/9c9d5782dc7fed6c8a556ab5c1707e5b6f2621dd/jbang-catalog.json",
+      "link": "https://github.com/itsallcode/openfasttrace/blob/6534a03736f4643436cc849fd70ee9e24b1e82a9/jbang-catalog.json",
       "aliases": [
         {
           "a": "oft",
@@ -707,7 +707,7 @@
       "name": "quarkus-roq",
       "stars": 163,
       "icon": "https://avatars.githubusercontent.com/u/69191779?v\u003d4",
-      "link": "https://github.com/quarkiverse/quarkus-roq/blob/05271aeab58573cabcd26d6d843a3ca05712bf90/jbang-catalog.json",
+      "link": "https://github.com/quarkiverse/quarkus-roq/blob/e20343de5429cb9b4830d17f60a6555100fe637a/jbang-catalog.json",
       "aliases": [
         {
           "a": "roq",
@@ -840,28 +840,6 @@
       "templates": []
     },
     {
-      "owner": "Sanne",
-      "name": "incus-spawn",
-      "stars": 79,
-      "icon": "https://avatars.githubusercontent.com/u/42573?v\u003d4",
-      "link": "https://github.com/Sanne/incus-spawn/blob/10b5a8f6ad92aea303c161a01b0389dfe49c4e89/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "isx",
-          "d": "\u003cp\u003eSafe sandboxes for AI coding agents\u003c/p\u003e\n",
-          "s": "https://github.com/Sanne/incus-spawn/releases/latest/download/incus-spawn-runner.jar",
-          "c": "isx@Sanne/incus-spawn"
-        },
-        {
-          "a": "isx-proxy",
-          "d": "\u003cp\u003eThe isx proxy, which adds your credentials to requests leaving an instance. isx needs it: install both aliases.\u003c/p\u003e\n",
-          "s": "https://github.com/Sanne/incus-spawn/releases/latest/download/isx-proxy-runner.jar",
-          "c": "isx-proxy@Sanne/incus-spawn"
-        }
-      ],
-      "templates": []
-    },
-    {
       "owner": "archgate",
       "name": "cli",
       "stars": 79,
@@ -888,6 +866,28 @@
           "a": "policypanda",
           "s": "templates/panda/PolicyPanda.java",
           "c": "policypanda@commonhaus/foundation"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "Sanne",
+      "name": "incus-spawn",
+      "stars": 78,
+      "icon": "https://avatars.githubusercontent.com/u/42573?v\u003d4",
+      "link": "https://github.com/Sanne/incus-spawn/blob/2d597dd3e393512bdee0d5a64b2184809700088b/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "isx",
+          "d": "\u003cp\u003eSafe sandboxes for AI coding agents\u003c/p\u003e\n",
+          "s": "https://github.com/Sanne/incus-spawn/releases/latest/download/incus-spawn-runner.jar",
+          "c": "isx@Sanne/incus-spawn"
+        },
+        {
+          "a": "isx-proxy",
+          "d": "\u003cp\u003eThe isx proxy, which adds your credentials to requests leaving an instance. isx needs it: install both aliases.\u003c/p\u003e\n",
+          "s": "https://github.com/Sanne/incus-spawn/releases/latest/download/isx-proxy-runner.jar",
+          "c": "isx-proxy@Sanne/incus-spawn"
         }
       ],
       "templates": []
@@ -1059,28 +1059,6 @@
           "c": "netrc@jbangdev"
         }
       ]
-    },
-    {
-      "owner": "icantcodefyi",
-      "name": "openui-javafx",
-      "stars": 59,
-      "icon": "https://avatars.githubusercontent.com/u/173885384?v\u003d4",
-      "link": "https://github.com/icantcodefyi/openui-javafx/blob/b05fe3f2da7c9c8ccda441985a64d4fa36196a72/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "openui",
-          "d": "\u003cp\u003eStream a flight booking form into native JavaFX controls with OpenUI/FX\u003c/p\u003e\n",
-          "s": "jbang/OpenUIDemo.java",
-          "c": "openui@icantcodefyi/openui-javafx"
-        },
-        {
-          "a": "openui-smoke",
-          "d": "\u003cp\u003eStream the same demo headless through Monocle, check the form and print OK\u003c/p\u003e\n",
-          "s": "jbang/OpenUIDemo.java",
-          "c": "openui-smoke@icantcodefyi/openui-javafx"
-        }
-      ],
-      "templates": []
     },
     {
       "owner": "ZenWave360",
@@ -1852,7 +1830,7 @@
       "name": "jbang.dev",
       "stars": 14,
       "icon": "https://avatars.githubusercontent.com/u/60074102?v\u003d4",
-      "link": "https://github.com/jbangdev/jbang.dev/blob/1626ddd7a8189cefe2191cc07ee9e395babbc00e/public/jbang-catalog.json",
+      "link": "https://github.com/jbangdev/jbang.dev/blob/78b06b9bec751e527c3110ff4785741af8384bff/public/jbang-catalog.json",
       "aliases": [
         {
           "a": "main",
@@ -2035,7 +2013,7 @@
       "name": "llm4j",
       "stars": 10,
       "icon": "https://avatars.githubusercontent.com/u/68538997?v\u003d4",
-      "link": "https://github.com/srijithunni7182/llm4j/blob/14fc34be2969183a9ce209b40e258094e5cd0d5e/jbang-catalog.json",
+      "link": "https://github.com/srijithunni7182/llm4j/blob/59fbcf19f82376a74eff0b19d30f8555373fa97c/jbang-catalog.json",
       "aliases": [
         {
           "a": "weave",
@@ -2694,7 +2672,7 @@
       "name": "diderot",
       "stars": 5,
       "icon": "https://avatars.githubusercontent.com/u/650571?v\u003d4",
-      "link": "https://github.com/sunix/diderot/blob/8f5125c52ee38fa5a2a687d9d5056272053d86f6/jbang-catalog.json",
+      "link": "https://github.com/sunix/diderot/blob/a01b87e3caccd2a012f4668770eec6c7b8c3bb86/jbang-catalog.json",
       "aliases": [
         {
           "a": "diderot",
@@ -2832,6 +2810,64 @@
       "templates": []
     },
     {
+      "owner": "liberation-data",
+      "name": "fornax4j",
+      "stars": 4,
+      "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
+      "link": "https://github.com/liberation-data/fornax4j/blob/7e5df553042a91d12658f0c816017a7dd215d402/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "fornax",
+          "d": "\u003cp\u003eFornax: open models in-process on your GPU, from Java. jbang fornax@fornax4j chat qwen3-4b; also image, song, speak, transcribe, see, pull, list, server\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.5",
+          "c": "fornax@liberation-data/fornax4j"
+        },
+        {
+          "a": "chat",
+          "d": "\u003cp\u003eChat with a language model, downloaded on first use: jbang chat@fornax4j qwen3-4b [\u0026quot;prompt\u0026quot;]\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.5",
+          "c": "chat@liberation-data/fornax4j"
+        },
+        {
+          "a": "image",
+          "d": "\u003cp\u003eDraw an image: jbang image@fornax4j flux2-klein \u0026quot;a red fox in the snow\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.5",
+          "c": "image@liberation-data/fornax4j"
+        },
+        {
+          "a": "song",
+          "d": "\u003cp\u003eMake a song: jbang song@fornax4j ace-step-turbo \u0026quot;a folk song about rain\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.5",
+          "c": "song@liberation-data/fornax4j"
+        },
+        {
+          "a": "speak",
+          "d": "\u003cp\u003eText to speech with Kokoro: jbang speak@fornax4j \u0026quot;Hello from Fornax\u0026quot;\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.5",
+          "c": "speak@liberation-data/fornax4j"
+        },
+        {
+          "a": "transcribe",
+          "d": "\u003cp\u003eSpeech to text with Whisper: jbang transcribe@fornax4j talk.wav\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.5",
+          "c": "transcribe@liberation-data/fornax4j"
+        },
+        {
+          "a": "see",
+          "d": "\u003cp\u003eAsk a vision model about an image: jbang see@fornax4j qwen3-vl-4b photo.jpg\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.5",
+          "c": "see@liberation-data/fornax4j"
+        },
+        {
+          "a": "server",
+          "d": "\u003cp\u003eAn OpenAI-compatible HTTP API over Fornax\u0027s models: jbang server@fornax4j\u003c/p\u003e\n",
+          "s": "org.fornax4j:fornax-cli:0.4.5",
+          "c": "server@liberation-data/fornax4j"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "alxkm",
       "name": "java-concurrency-interview",
       "stars": 4,
@@ -2859,64 +2895,6 @@
           "d": "\u003cp\u003eGenerate static HTML UI from OpenAPI specifications\u003c/p\u003e\n",
           "s": "com.github.t1:openapi-ui-cli:RELEASE",
           "c": "openapi-ui@t1/openapi-ui-next"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "liberation-data",
-      "name": "fornax4j",
-      "stars": 4,
-      "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
-      "link": "https://github.com/liberation-data/fornax4j/blob/f9f6a1ef2e8ca77667f0d4746cc4fd28af126713/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "fornax",
-          "d": "\u003cp\u003eFornax: open models in-process on your GPU, from Java. jbang fornax@fornax4j chat qwen3-4b; also image, song, speak, transcribe, see, pull, list, server\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.4",
-          "c": "fornax@liberation-data/fornax4j"
-        },
-        {
-          "a": "chat",
-          "d": "\u003cp\u003eChat with a language model, downloaded on first use: jbang chat@fornax4j qwen3-4b [\u0026quot;prompt\u0026quot;]\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.4",
-          "c": "chat@liberation-data/fornax4j"
-        },
-        {
-          "a": "image",
-          "d": "\u003cp\u003eDraw an image: jbang image@fornax4j flux2-klein \u0026quot;a red fox in the snow\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.4",
-          "c": "image@liberation-data/fornax4j"
-        },
-        {
-          "a": "song",
-          "d": "\u003cp\u003eMake a song: jbang song@fornax4j ace-step-turbo \u0026quot;a folk song about rain\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.4",
-          "c": "song@liberation-data/fornax4j"
-        },
-        {
-          "a": "speak",
-          "d": "\u003cp\u003eText to speech with Kokoro: jbang speak@fornax4j \u0026quot;Hello from Fornax\u0026quot;\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.4",
-          "c": "speak@liberation-data/fornax4j"
-        },
-        {
-          "a": "transcribe",
-          "d": "\u003cp\u003eSpeech to text with Whisper: jbang transcribe@fornax4j talk.wav\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.4",
-          "c": "transcribe@liberation-data/fornax4j"
-        },
-        {
-          "a": "see",
-          "d": "\u003cp\u003eAsk a vision model about an image: jbang see@fornax4j qwen3-vl-4b photo.jpg\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.4",
-          "c": "see@liberation-data/fornax4j"
-        },
-        {
-          "a": "server",
-          "d": "\u003cp\u003eAn OpenAI-compatible HTTP API over Fornax\u0027s models: jbang server@fornax4j\u003c/p\u003e\n",
-          "s": "org.fornax4j:fornax-cli:0.4.4",
-          "c": "server@liberation-data/fornax4j"
         }
       ],
       "templates": []
@@ -3367,7 +3345,7 @@
       "name": "facepalm-maven-plugin",
       "stars": 3,
       "icon": "https://avatars.githubusercontent.com/u/21295587?v\u003d4",
-      "link": "https://github.com/nikolas-charalambidis/facepalm-maven-plugin/blob/800a5832c86ebe020170a96053c1ff0e60b92dc6/jbang-catalog.json",
+      "link": "https://github.com/nikolas-charalambidis/facepalm-maven-plugin/blob/5fe4c6bc06f89c06ebbbf86f4cc0d54a05b3eb2e/jbang-catalog.json",
       "aliases": [
         {
           "a": "facepalm",
@@ -3412,6 +3390,28 @@
           "d": "\u003cp\u003eArXiv MCP Server\u003c/p\u003e\n",
           "s": "https://github.com/glaforge/arxiv-mcp-server/releases/latest/download/arxiv-mcp-server-runner.jar",
           "c": "arxiv-mcp@glaforge/arxiv-mcp-server"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "icantcodefyi",
+      "name": "openui-javafx",
+      "stars": 3,
+      "icon": "https://avatars.githubusercontent.com/u/173885384?v\u003d4",
+      "link": "https://github.com/icantcodefyi/openui-javafx/blob/525f91ab0cb79365908c53dad0e0a4250b23002a/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "openui",
+          "d": "\u003cp\u003eStream a flight booking form into native JavaFX controls with OpenUI/FX\u003c/p\u003e\n",
+          "s": "jbang/OpenUIDemo.java",
+          "c": "openui@icantcodefyi/openui-javafx"
+        },
+        {
+          "a": "openui-smoke",
+          "d": "\u003cp\u003eStream the same demo headless through Monocle, check the form and print OK\u003c/p\u003e\n",
+          "s": "jbang/OpenUIDemo.java",
+          "c": "openui-smoke@icantcodefyi/openui-javafx"
         }
       ],
       "templates": []
@@ -3568,6 +3568,22 @@
       "templates": []
     },
     {
+      "owner": "Gardeone12",
+      "name": "GLogStore",
+      "stars": 2,
+      "icon": "https://avatars.githubusercontent.com/u/206459270?v\u003d4",
+      "link": "https://github.com/Gardeone12/GLogStore/blob/6fa60fa255230bc345e8f3b5b7bd4d15a49a22d1/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "glog",
+          "d": "\u003cp\u003eGlog CLI\u003c/p\u003e\n",
+          "s": "io.github.gardeone12:glog-cli:0.2.0",
+          "c": "glog@Gardeone12/GLogStore"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "maxandersen",
       "name": "skills",
       "stars": 2,
@@ -3615,29 +3631,13 @@
       "name": "atunko",
       "stars": 2,
       "icon": "https://avatars.githubusercontent.com/u/264616968?v\u003d4",
-      "link": "https://github.com/atunko-dev/atunko/blob/d2d5cf93fd3cb50b76be97219f268e94a327999a/jbang-catalog.json",
+      "link": "https://github.com/atunko-dev/atunko/blob/b2aef31e9efe6227643b1292773a4d5ec99d0461/jbang-catalog.json",
       "aliases": [
         {
           "a": "atunko",
           "d": "\u003cp\u003eatunko — TUI + CLI for OpenRewrite: browse, search, configure and run recipes\u003c/p\u003e\n",
           "s": "https://github.com/atunko-dev/atunko/releases/download/snapshot/atunko.jar",
           "c": "atunko@atunko-dev/atunko"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "Gardeone12",
-      "name": "GLogStore",
-      "stars": 2,
-      "icon": "https://avatars.githubusercontent.com/u/206459270?v\u003d4",
-      "link": "https://github.com/Gardeone12/GLogStore/blob/b12044f087d918c0d618c60656f2565ecc7637bd/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "glog",
-          "d": "\u003cp\u003eGlog CLI\u003c/p\u003e\n",
-          "s": "io.github.gardeone12:glog-cli:0.2.0",
-          "c": "glog@Gardeone12/GLogStore"
         }
       ],
       "templates": []
@@ -3825,7 +3825,7 @@
       "name": "quarkit",
       "stars": 2,
       "icon": "https://avatars.githubusercontent.com/u/558276?v\u003d4",
-      "link": "https://github.com/snowdrop/quarkit/blob/30ec565f7e2b12d86543803d7c0c9d1bca2d3a0c/jbang-catalog.json",
+      "link": "https://github.com/snowdrop/quarkit/blob/870721ec735a86eb5704eed5999fbaad3ef20d55/jbang-catalog.json",
       "aliases": [
         {
           "a": "mtool",
@@ -5942,7 +5942,7 @@
       "name": "core-utils",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/149853618?v\u003d4",
-      "link": "https://github.com/krm-demo/core-utils/blob/90963ae74668ad608f63c413e38b6a503110f678/jbang-catalog.json",
+      "link": "https://github.com/krm-demo/core-utils/blob/4219a9d5798abf31d5fd438c51de09aab086c30e/jbang-catalog.json",
       "aliases": [
         {
           "a": "th-tool",
@@ -7523,7 +7523,7 @@
       "name": "FGU_MCP_Server",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/8014692?v\u003d4",
-      "link": "https://github.com/rmcdouga/FGU_MCP_Server/blob/607a58a9ac969678ce86ccaeccd209b7e800fa1a/jbang-catalog.json",
+      "link": "https://github.com/rmcdouga/FGU_MCP_Server/blob/a3842b054cb3dc50438ded121cf646a81338775b/jbang-catalog.json",
       "aliases": [
         {
           "a": "fgu_mcp_server",
@@ -9006,7 +9006,7 @@
       "name": "jbang-catalog",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/430114?v\u003d4",
-      "link": "https://github.com/mthmulders/jbang-catalog/blob/102d6f18c8e2a284896fa56f52f74592caa2ba2b/jbang-catalog.json",
+      "link": "https://github.com/mthmulders/jbang-catalog/blob/92aaba49ba355eb4962d506d6800727a3d496cd3/jbang-catalog.json",
       "aliases": [
         {
           "a": "mcs-snapshot",
