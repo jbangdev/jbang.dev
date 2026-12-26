@@ -1,5 +1,5 @@
 {
-  "aliasCount": 1048,
+  "aliasCount": 1050,
   "templateCount": 83,
   "catalogs": [
     {
@@ -32,36 +32,42 @@
       "name": "oshi",
       "stars": 5289,
       "icon": "https://avatars.githubusercontent.com/u/21304425?v\u003d4",
-      "link": "https://github.com/oshi/oshi/blob/6dbf83e57a325c0e8f2a2f5aa4a62f4370bc2d2d/jbang-catalog.json",
+      "link": "https://github.com/oshi/oshi/blob/47ed99a74a9b92ae99a70e65eb51029d91c201ba/jbang-catalog.json",
       "aliases": [
+        {
+          "a": "report",
+          "d": "\u003cp\u003eFull report of this system, as SystemInfoTest prints it\u003c/p\u003e\n",
+          "s": "com.github.oshi:oshi-demo:7.9.1",
+          "c": "report@oshi/oshi"
+        },
         {
           "a": "json",
           "d": "\u003cp\u003eJSON dump of the CPU and memory\u003c/p\u003e\n",
-          "s": "com.github.oshi:oshi-demo:7.9.0",
+          "s": "com.github.oshi:oshi-demo:7.9.1",
           "c": "json@oshi/oshi"
         },
         {
           "a": "gui",
           "d": "\u003cp\u003eSwing GUI dashboard\u003c/p\u003e\n",
-          "s": "com.github.oshi:oshi-demo:7.9.0",
+          "s": "com.github.oshi:oshi-demo:7.9.1",
           "c": "gui@oshi/oshi"
         },
         {
           "a": "detectvm",
           "d": "\u003cp\u003eDetect a virtual machine or container\u003c/p\u003e\n",
-          "s": "com.github.oshi:oshi-demo:7.9.0",
+          "s": "com.github.oshi:oshi-demo:7.9.1",
           "c": "detectvm@oshi/oshi"
         },
         {
           "a": "id",
           "d": "\u003cp\u003eGenerate a hardware-based machine identifier\u003c/p\u003e\n",
-          "s": "com.github.oshi:oshi-demo:7.9.0",
+          "s": "com.github.oshi:oshi-demo:7.9.1",
           "c": "id@oshi/oshi"
         },
         {
           "a": "diskstore",
           "d": "\u003cp\u003eShow the disk store backing a path\u003c/p\u003e\n",
-          "s": "com.github.oshi:oshi-demo:7.9.0",
+          "s": "com.github.oshi:oshi-demo:7.9.1",
           "c": "diskstore@oshi/oshi"
         }
       ],
@@ -83,6 +89,21 @@
       "templates": []
     },
     {
+      "owner": "validator",
+      "name": "validator",
+      "stars": 2025,
+      "icon": "https://avatars.githubusercontent.com/u/498971?v\u003d4",
+      "link": "https://github.com/validator/validator/blob/f695b15e900fe523120c068d5d1a1ad039d156a1/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "vnu",
+          "s": "https://github.com/validator/validator/releases/download/latest/vnu.jar",
+          "c": "vnu@validator/validator"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "NanowarOfSteel",
       "name": "HelloWorld",
       "stars": 2025,
@@ -98,24 +119,9 @@
       "templates": []
     },
     {
-      "owner": "validator",
-      "name": "validator",
-      "stars": 2024,
-      "icon": "https://avatars.githubusercontent.com/u/498971?v\u003d4",
-      "link": "https://github.com/validator/validator/blob/f695b15e900fe523120c068d5d1a1ad039d156a1/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "vnu",
-          "s": "https://github.com/validator/validator/releases/download/latest/vnu.jar",
-          "c": "vnu@validator/validator"
-        }
-      ],
-      "templates": []
-    },
-    {
       "owner": "jbangdev",
       "name": "jbang",
-      "stars": 1891,
+      "stars": 1892,
       "icon": "https://avatars.githubusercontent.com/u/60074102?v\u003d4",
       "link": "https://github.com/jbangdev/jbang/blob/a0fe20ee86a542770104f17a97d09d473ebe4d1c/docs/modules/ROOT/examples/jbang-catalog.json",
       "aliases": [
@@ -549,9 +555,9 @@
     {
       "owner": "citrusframework",
       "name": "citrus",
-      "stars": 488,
+      "stars": 489,
       "icon": "https://avatars.githubusercontent.com/u/27848811?v\u003d4",
-      "link": "https://github.com/citrusframework/citrus/blob/abb708c6de8bee8957def25602e3aeb34710a5a8/jbang-catalog.json",
+      "link": "https://github.com/citrusframework/citrus/blob/8e9169fe5d415e882745cb70f65537f8134dad91/jbang-catalog.json",
       "aliases": [
         {
           "a": "citrus",
@@ -623,7 +629,7 @@
     {
       "owner": "jdubois",
       "name": "boot-ui",
-      "stars": 366,
+      "stars": 367,
       "icon": "https://avatars.githubusercontent.com/u/316835?v\u003d4",
       "link": "https://github.com/jdubois/boot-ui/blob/a58b12d2809000a7dd243e602741490b4d5309a4/jbang-catalog.json",
       "aliases": [
@@ -844,7 +850,7 @@
       "name": "cli",
       "stars": 79,
       "icon": "https://avatars.githubusercontent.com/u/207676178?v\u003d4",
-      "link": "https://github.com/archgate/cli/blob/176e417b214fbded3233147e2a9d40759ea1eb35/shims/maven/jbang-catalog.json",
+      "link": "https://github.com/archgate/cli/blob/9a7189a327c82e70d6c4324b5eb93608c30e9c52/shims/maven/jbang-catalog.json",
       "aliases": [
         {
           "a": "archgate",
@@ -875,7 +881,7 @@
       "name": "incus-spawn",
       "stars": 78,
       "icon": "https://avatars.githubusercontent.com/u/42573?v\u003d4",
-      "link": "https://github.com/Sanne/incus-spawn/blob/64e7f3035a33c78b45567ea91d989e90f263d235/jbang-catalog.json",
+      "link": "https://github.com/Sanne/incus-spawn/blob/1762d0c2a3e3f2185bff21a7edc7583b4edcf500/jbang-catalog.json",
       "aliases": [
         {
           "a": "isx",
@@ -1065,7 +1071,7 @@
       "name": "zenwave-sdk",
       "stars": 57,
       "icon": "https://avatars.githubusercontent.com/u/93670347?v\u003d4",
-      "link": "https://github.com/ZenWave360/zenwave-sdk/blob/8f3ee184f88b54bacec3f5f4c5076d1cc7a402d9/jbang-catalog.json",
+      "link": "https://github.com/ZenWave360/zenwave-sdk/blob/e3df4cda015c3665de7014a5eac5f4e8b15c7d21/jbang-catalog.json",
       "aliases": [
         {
           "a": "release",
@@ -1154,7 +1160,7 @@
       "name": "wanaku-barn",
       "stars": 48,
       "icon": "https://avatars.githubusercontent.com/u/200620763?v\u003d4",
-      "link": "https://github.com/wanaku-ai/wanaku-barn/blob/409d5a73a9d4d526a1b32f7009b79ce371311c99/jbang-catalog.json",
+      "link": "https://github.com/wanaku-ai/wanaku-barn/blob/7ee4204c01ec095ba9036fcb7954a21e1e95e49d/jbang-catalog.json",
       "aliases": [
         {
           "a": "wanaku",
@@ -1170,7 +1176,7 @@
       "name": "jairosvg",
       "stars": 48,
       "icon": "https://avatars.githubusercontent.com/u/129743?v\u003d4",
-      "link": "https://github.com/brunoborges/jairosvg/blob/9851e967bb51b2796baded9184f1156c48813cf1/jbang-catalog.json",
+      "link": "https://github.com/brunoborges/jairosvg/blob/3bddc8bb7b328dcc65059d03798f766e68c139b3/jbang-catalog.json",
       "aliases": [
         {
           "a": "jairosvg",
@@ -1783,12 +1789,12 @@
       "name": "drivine4j",
       "stars": 16,
       "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
-      "link": "https://github.com/liberation-data/drivine4j/blob/426510cd31048fa5a69b8522bf68b57c0930f70e/jbang-catalog.json",
+      "link": "https://github.com/liberation-data/drivine4j/blob/3f289e3576f6c073b11c97c46ef4b3a1660d31bd/jbang-catalog.json",
       "aliases": [
         {
           "a": "drivine",
           "d": "\u003cp\u003eThe drivine command line: Cypher from your shell, on Neo4j, Memgraph, FalkorDB, Postgres, Oracle and SQLite. \u003ca rel\u003d\"nofollow\" href\u003d\"https://drivine.org\"\u003ehttps://drivine.org\u003c/a\u003e\u003c/p\u003e\n",
-          "s": "org.drivine:drivine4j-cli:12.1.0",
+          "s": "org.drivine:drivine4j-cli:12.2.0",
           "c": "drivine@liberation-data/drivine4j"
         }
       ],
@@ -1830,7 +1836,7 @@
       "name": "jbang.dev",
       "stars": 14,
       "icon": "https://avatars.githubusercontent.com/u/60074102?v\u003d4",
-      "link": "https://github.com/jbangdev/jbang.dev/blob/5de1155a4dee59cec91122e79b1b9600e0861749/public/jbang-catalog.json",
+      "link": "https://github.com/jbangdev/jbang.dev/blob/79e3e118c0cc873bb407700e574af423c8797bef/public/jbang-catalog.json",
       "aliases": [
         {
           "a": "main",
@@ -2013,7 +2019,7 @@
       "name": "llm4j",
       "stars": 10,
       "icon": "https://avatars.githubusercontent.com/u/68538997?v\u003d4",
-      "link": "https://github.com/srijithunni7182/llm4j/blob/16562c48458d0cc32c778de2193134e2667c6817/jbang-catalog.json",
+      "link": "https://github.com/srijithunni7182/llm4j/blob/b6b7563e762f4b57bda40ce9f9a19afcb69c15ce/jbang-catalog.json",
       "aliases": [
         {
           "a": "weave",
@@ -2073,7 +2079,7 @@
       "name": "jaiclaw",
       "stars": 9,
       "icon": "https://avatars.githubusercontent.com/u/4186933?v\u003d4",
-      "link": "https://github.com/glawson6/jaiclaw/blob/088145a8f1a09c79e5939630689635bb8ae26de6/jbang-catalog.json",
+      "link": "https://github.com/glawson6/jaiclaw/blob/edfb2c9aa9c818efc1dca411a9c3509f0bb168ff/jbang-catalog.json",
       "aliases": [
         {
           "a": "shell",
@@ -2707,7 +2713,7 @@
       "name": "fornax4j",
       "stars": 5,
       "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
-      "link": "https://github.com/liberation-data/fornax4j/blob/3287ae3b310ae0b3415c3544f9dd1c087f1ea30e/jbang-catalog.json",
+      "link": "https://github.com/liberation-data/fornax4j/blob/22bd1a00f5056ffee5b74661ef2da5c3749d4b0f/jbang-catalog.json",
       "aliases": [
         {
           "a": "fornax",
@@ -3789,7 +3795,7 @@
       "name": "jbang-catalog",
       "stars": 2,
       "icon": "https://avatars.githubusercontent.com/u/81020166?v\u003d4",
-      "link": "https://github.com/jreleaser/jbang-catalog/blob/e8c85f6c3422e7589ecbf27e4138273c0fd42131/jbang-catalog.json",
+      "link": "https://github.com/jreleaser/jbang-catalog/blob/af0bdd978816f9970a039131728cc3265472a46d/jbang-catalog.json",
       "aliases": [
         {
           "a": "jreleaser",
@@ -5133,7 +5139,7 @@
       "name": "MK8",
       "stars": 1,
       "icon": "https://avatars.githubusercontent.com/u/83936?v\u003d4",
-      "link": "https://github.com/gazolla/MK8/blob/c87526c2c86485e347a7a8ffc152bb5cd2f79a37/jbang-catalog.json",
+      "link": "https://github.com/gazolla/MK8/blob/5c1aa20f169b3ec0147d98993460e049d5c38f3d/jbang-catalog.json",
       "aliases": [
         {
           "a": "mk8",
@@ -6004,7 +6010,7 @@
       "name": "core-utils",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/149853618?v\u003d4",
-      "link": "https://github.com/krm-demo/core-utils/blob/6861b4c077b79c374194a8efd9251f56e3e59973/jbang-catalog.json",
+      "link": "https://github.com/krm-demo/core-utils/blob/e0e50e4c4ead843f80891990b4755b0acee01708/jbang-catalog.json",
       "aliases": [
         {
           "a": "th-tool",
@@ -6404,7 +6410,7 @@
       "name": "onecx-guardrail",
       "stars": 0,
       "icon": "https://avatars.githubusercontent.com/u/110223126?v\u003d4",
-      "link": "https://github.com/onecx/onecx-guardrail/blob/58a8b198aaf3d1be21151ef368c5d44eecd094cc/jbang-catalog.json",
+      "link": "https://github.com/onecx/onecx-guardrail/blob/b76f815021496736f884dd26324ba8b03f4f5563/jbang-catalog.json",
       "aliases": [
         {
           "a": "guardrail",
@@ -8998,6 +9004,22 @@
           "d": "\u003cp\u003eOne-shot PostgreSQL executor for LLM agents\u003c/p\u003e\n",
           "s": "pgcheck.java",
           "c": "pgcheck@garodriguezlp/pgcheck"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "kotselidis",
+      "name": "a-brain-in-a-jar",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/17125884?v\u003d4",
+      "link": "https://github.com/kotselidis/a-brain-in-a-jar/blob/77fe98614c3f96591459a0af2f354e64a93ac7dd/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "brain",
+          "d": "\u003cp\u003eEvery neuron of a fruit fly, live on the GPU: give it sugar and watch the signal travel. Quarkus, TornadoVM\u003c/p\u003e\n",
+          "s": "BrainInAJar.java",
+          "c": "brain@kotselidis/a-brain-in-a-jar"
         }
       ],
       "templates": []
