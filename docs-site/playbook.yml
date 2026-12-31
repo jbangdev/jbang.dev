@@ -13,12 +13,15 @@ asciidoc:
 
 content:
   sources:
-    - url: https://github.com/jbangdev/jbang.dev
-      branches: main
+    # The leading ./ anchors this checkout to the playbook, not Maven's working directory.
+    - url: ./..
+      branches: HEAD
       start_path: docs-site
     - url: https://github.com/jbangdev/jbang
       branches: main
       start_path: docs
+    - url: https://github.com/jbangdev/jbang-cookbook
+      branches: main
     - url: https://github.com/jbangdev/jbang-idea
       branches: main
       start_path: docs

@@ -48,4 +48,8 @@ run = "open docs-site/build/site/index.html"
 
 [tasks.setup-docs]
 description = "Clone the relevant folders for documentation"
-run = "([ -d ../jbang ] || git clone https://github.com/jbangdev/jbang ../jbang) && ([ -d ../jbang-vscode ] || git clone https://github.com/jbangdev/jbang-vscode ../jbang-vscode) && ([ -d ../jbang-idea ] || git clone https://github.com/jbangdev/jbang-idea ../jbang-idea)"
+run = """
+for repo in jbang jbang-cookbook jbang-vscode jbang-idea jbang-maven-plugin jbang-gradle-plugin; do
+  [ -d "../$repo" ] || git clone "https://github.com/jbangdev/$repo" "../$repo" || exit 1
+done
+"""

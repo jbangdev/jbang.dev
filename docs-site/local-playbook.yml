@@ -16,6 +16,8 @@ content:
     - url: ../../jbang
       branches: HEAD
       start_path: docs
+    - url: ../../jbang-cookbook
+      branches: HEAD
     - url: ../../jbang-idea
       branches: HEAD
       start_path: docs
