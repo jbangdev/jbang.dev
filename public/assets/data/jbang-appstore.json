@@ -5,7 +5,7 @@
     {
       "owner": "apple",
       "name": "pkl",
-      "stars": 11617,
+      "stars": 11619,
       "icon": "https://avatars.githubusercontent.com/u/10639145?v\u003d4",
       "link": "https://github.com/apple/pkl/blob/7aa945e20a804a9462a28903fbe3b31882b79fa3/jbang-catalog.json",
       "aliases": [
@@ -32,7 +32,7 @@
       "name": "oshi",
       "stars": 5289,
       "icon": "https://avatars.githubusercontent.com/u/21304425?v\u003d4",
-      "link": "https://github.com/oshi/oshi/blob/fb98a834cc7aae67cf2bdeabc7da7261f121516c/jbang-catalog.json",
+      "link": "https://github.com/oshi/oshi/blob/8106168df16b5fd9b871c96e3c31fe0648d6e7c1/jbang-catalog.json",
       "aliases": [
         {
           "a": "report",
@@ -93,7 +93,7 @@
       "name": "validator",
       "stars": 2034,
       "icon": "https://avatars.githubusercontent.com/u/498971?v\u003d4",
-      "link": "https://github.com/validator/validator/blob/5962af33735b9137e048854caa67dbfe346deb56/jbang-catalog.json",
+      "link": "https://github.com/validator/validator/blob/66d51da65a508f2544d64fbed1bc7043d4594395/jbang-catalog.json",
       "aliases": [
         {
           "a": "vnu",
@@ -199,7 +199,7 @@
     {
       "owner": "tamboui",
       "name": "tamboui",
-      "stars": 717,
+      "stars": 718,
       "icon": "https://avatars.githubusercontent.com/u/251016663?v\u003d4",
       "link": "https://github.com/tamboui/tamboui/blob/2bc2599c70dbb5576b11583231ab06168ae1afbc/jbang-catalog.json",
       "aliases": [
@@ -555,9 +555,9 @@
     {
       "owner": "citrusframework",
       "name": "citrus",
-      "stars": 488,
+      "stars": 489,
       "icon": "https://avatars.githubusercontent.com/u/27848811?v\u003d4",
-      "link": "https://github.com/citrusframework/citrus/blob/c717f05f55c4cd281369da8126c6ba85ae928f3f/jbang-catalog.json",
+      "link": "https://github.com/citrusframework/citrus/blob/164d49b5b472cec0661227ace54cb6631a968844/jbang-catalog.json",
       "aliases": [
         {
           "a": "citrus",
@@ -631,7 +631,7 @@
       "name": "boot-ui",
       "stars": 376,
       "icon": "https://avatars.githubusercontent.com/u/316835?v\u003d4",
-      "link": "https://github.com/jdubois/boot-ui/blob/4a0dd7521fbc9a8836d345dbdfda29f8a9de629a/jbang-catalog.json",
+      "link": "https://github.com/jdubois/boot-ui/blob/bcc05137af19a78fcc02dd17ba1796bd0790ea84/jbang-catalog.json",
       "aliases": [
         {
           "a": "bootui",
@@ -645,7 +645,7 @@
     {
       "owner": "itsallcode",
       "name": "openfasttrace",
-      "stars": 227,
+      "stars": 228,
       "icon": "https://avatars.githubusercontent.com/u/12786252?v\u003d4",
       "link": "https://github.com/itsallcode/openfasttrace/blob/53ab4fb4dde813bade486cb0a4833573543abe8c/jbang-catalog.json",
       "aliases": [
@@ -786,6 +786,34 @@
       "templates": []
     },
     {
+      "owner": "jenesis",
+      "name": "jenesis",
+      "stars": 105,
+      "icon": "https://avatars.githubusercontent.com/u/319352130?v\u003d4",
+      "link": "https://github.com/jenesis/jenesis/blob/50f12a5357f69bf11c45637e3290e15175f7217a/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "jenesis-make",
+          "d": "\u003cp\u003eBuilds the project in the current folder with the released Jenesis engine.\u003c/p\u003e\n",
+          "s": "build.jenesis:build.jenesis:0.19.1",
+          "c": "jenesis-make@jenesis/jenesis"
+        },
+        {
+          "a": "jenesis-exec",
+          "d": "\u003cp\u003eBuilds the project in the current folder with the released Jenesis engine and runs its main class.\u003c/p\u003e\n",
+          "s": "build.jenesis:build.jenesis:0.19.1",
+          "c": "jenesis-exec@jenesis/jenesis"
+        },
+        {
+          "a": "jpx",
+          "d": "\u003cp\u003eRuns a published Java module or Maven artifact, as npx does for npm packages.\u003c/p\u003e\n",
+          "s": "build.jenesis:build.jenesis:0.19.1",
+          "c": "jpx@jenesis/jenesis"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "spring-ai-community",
       "name": "agent-client",
       "stars": 105,
@@ -797,34 +825,6 @@
           "d": "\u003cp\u003eSpring AI Agents launcher - run AI agents on your codebase\u003c/p\u003e\n",
           "s": "https://raw.githubusercontent.com/spring-ai-community/agent-client/main/jbang/launcher.java",
           "c": "agents@spring-ai-community/agent-client"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "jenesis",
-      "name": "jenesis",
-      "stars": 104,
-      "icon": "https://avatars.githubusercontent.com/u/319352130?v\u003d4",
-      "link": "https://github.com/jenesis/jenesis/blob/8688052c02de93f4f12eca8b138e38b6a266c74a/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "jenesis-make",
-          "d": "\u003cp\u003eBuilds the project in the current folder with the released Jenesis engine.\u003c/p\u003e\n",
-          "s": "build.jenesis:build.jenesis:0.19.0",
-          "c": "jenesis-make@jenesis/jenesis"
-        },
-        {
-          "a": "jenesis-exec",
-          "d": "\u003cp\u003eBuilds the project in the current folder with the released Jenesis engine and runs its main class.\u003c/p\u003e\n",
-          "s": "build.jenesis:build.jenesis:0.19.0",
-          "c": "jenesis-exec@jenesis/jenesis"
-        },
-        {
-          "a": "jpx",
-          "d": "\u003cp\u003eRuns a published Java module or Maven artifact, as npx does for npm packages.\u003c/p\u003e\n",
-          "s": "build.jenesis:build.jenesis:0.19.0",
-          "c": "jpx@jenesis/jenesis"
         }
       ],
       "templates": []
@@ -850,7 +850,7 @@
       "name": "incus-spawn",
       "stars": 79,
       "icon": "https://avatars.githubusercontent.com/u/42573?v\u003d4",
-      "link": "https://github.com/Sanne/incus-spawn/blob/8f26f5b37533fcda8c462308bd8b31e05afbaff6/jbang-catalog.json",
+      "link": "https://github.com/Sanne/incus-spawn/blob/285d2ddd3cdc78357bd3701f7bb207f1af6e6070/jbang-catalog.json",
       "aliases": [
         {
           "a": "isx",
@@ -1071,7 +1071,7 @@
       "name": "zenwave-sdk",
       "stars": 57,
       "icon": "https://avatars.githubusercontent.com/u/93670347?v\u003d4",
-      "link": "https://github.com/ZenWave360/zenwave-sdk/blob/81b33430923c12748075e99abeeee9eeb4745692/jbang-catalog.json",
+      "link": "https://github.com/ZenWave360/zenwave-sdk/blob/e2f2fe0a401d86ef0d97129c9cadd718fa05fd00/jbang-catalog.json",
       "aliases": [
         {
           "a": "release",
@@ -1836,7 +1836,7 @@
       "name": "jbang.dev",
       "stars": 14,
       "icon": "https://avatars.githubusercontent.com/u/60074102?v\u003d4",
-      "link": "https://github.com/jbangdev/jbang.dev/blob/38a0d267d795c66390d3671f7505a3667d0f73b7/public/jbang-catalog.json",
+      "link": "https://github.com/jbangdev/jbang.dev/blob/b483c98b77e6ee93c61a532f013e46a4fda31c65/public/jbang-catalog.json",
       "aliases": [
         {
           "a": "main",
@@ -2259,7 +2259,7 @@
       "name": "fornax4j",
       "stars": 7,
       "icon": "https://avatars.githubusercontent.com/u/44997534?v\u003d4",
-      "link": "https://github.com/liberation-data/fornax4j/blob/387097cdcdd641d2d1e681d7f15c1c13e55f2ac8/jbang-catalog.json",
+      "link": "https://github.com/liberation-data/fornax4j/blob/e9a03a012b53421c8adb101837dedac76886edbd/jbang-catalog.json",
       "aliases": [
         {
           "a": "fornax",
@@ -2972,6 +2972,22 @@
       "templates": []
     },
     {
+      "owner": "contextswitcher",
+      "name": "koppter",
+      "stars": 4,
+      "icon": "https://avatars.githubusercontent.com/u/14792043?v\u003d4",
+      "link": "https://github.com/contextswitcher/koppter/blob/f2561e74baf525b70e42a3e19027af6108bfe8de/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "lint",
+          "d": "\u003cp\u003eChecks a todo.txt file and the files next to it for what koppter does not understand\u003c/p\u003e\n",
+          "s": ".jbang/KoppterLint.kt",
+          "c": "lint@contextswitcher/koppter"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "neo4j",
       "name": "jbang-catalog",
       "stars": 3,
@@ -3385,7 +3401,7 @@
       "name": "mazewall",
       "stars": 3,
       "icon": "https://avatars.githubusercontent.com/u/10074180?v\u003d4",
-      "link": "https://github.com/Pilleo/mazewall/blob/6a01a598b4667a8386973f345d0ca98c26c1ebaf/jbang-catalog.json",
+      "link": "https://github.com/Pilleo/mazewall/blob/b9372840c9177a9b7aa5c214e9255c2354b01433/jbang-catalog.json",
       "aliases": [
         {
           "a": "sbob",
@@ -3509,22 +3525,6 @@
           "a": "zw",
           "s": "io.zenwave360.sdk:zenwave-sdk-cli:2.1.0-SNAPSHOT",
           "c": "zw@ZenWave360/zenwave-playground~examples/kustomer-address-jpa"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "contextswitcher",
-      "name": "koppter",
-      "stars": 3,
-      "icon": "https://avatars.githubusercontent.com/u/14792043?v\u003d4",
-      "link": "https://github.com/contextswitcher/koppter/blob/f2561e74baf525b70e42a3e19027af6108bfe8de/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "lint",
-          "d": "\u003cp\u003eChecks a todo.txt file and the files next to it for what koppter does not understand\u003c/p\u003e\n",
-          "s": ".jbang/KoppterLint.kt",
-          "c": "lint@contextswitcher/koppter"
         }
       ],
       "templates": []
@@ -3656,7 +3656,7 @@
       "name": "atunko",
       "stars": 2,
       "icon": "https://avatars.githubusercontent.com/u/264616968?v\u003d4",
-      "link": "https://github.com/atunko-dev/atunko/blob/8a10a778b63e6d142d921ee8f63a0f4ba458a45c/jbang-catalog.json",
+      "link": "https://github.com/atunko-dev/atunko/blob/b28e9e71b61bb099650dfe13ec4985a93127a56c/jbang-catalog.json",
       "aliases": [
         {
           "a": "atunko",
@@ -4019,7 +4019,7 @@
       "name": "baby1948",
       "stars": 2,
       "icon": "https://avatars.githubusercontent.com/u/17125884?v\u003d4",
-      "link": "https://github.com/kotselidis/baby1948/blob/0a135bdfa908fd9eda17d74f1392b83004bd6962/jbang-catalog.json",
+      "link": "https://github.com/kotselidis/baby1948/blob/acd9da61fe60c6f27894f0ae4dd7d2b2494ed01e/jbang-catalog.json",
       "aliases": [
         {
           "a": "baby1948",
@@ -4199,7 +4199,7 @@
       "name": "fotorenamer",
       "stars": 1,
       "icon": "https://avatars.githubusercontent.com/u/1323134?v\u003d4",
-      "link": "https://github.com/ottlinger/fotorenamer/blob/a04863c21be52f1983bd854943c5a7b125eb0d25/jbang-catalog.json",
+      "link": "https://github.com/ottlinger/fotorenamer/blob/2c12a1828958f723817e2246a23c5e4edb2634de/jbang-catalog.json",
       "aliases": [
         {
           "a": "fotorenamer",
@@ -5100,6 +5100,22 @@
       "templates": []
     },
     {
+      "owner": "gazolla",
+      "name": "MK8",
+      "stars": 1,
+      "icon": "https://avatars.githubusercontent.com/u/83936?v\u003d4",
+      "link": "https://github.com/gazolla/MK8/blob/271358e7472e4d8e3f4f7769de2f0ab8e1625f96/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "mk8",
+          "d": "\u003cp\u003eThe MK8 platform\u0027s command: start, dev, stop, health, report, inspect an application under projects/\u003c/p\u003e\n",
+          "s": "launcher/mk8.java",
+          "c": "mk8@gazolla/MK8"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "jOOQ",
       "name": "jbang-catalog",
       "stars": 1,
@@ -5215,6 +5231,28 @@
       "templates": []
     },
     {
+      "owner": "dbuedenbender",
+      "name": "fxpilot",
+      "stars": 1,
+      "icon": "https://avatars.githubusercontent.com/u/5691507?v\u003d4",
+      "link": "https://github.com/dbuedenbender/fxpilot/blob/1aeb9787e7513627556d7c4d457d0bc7ea0e626c/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "fxpilot",
+          "d": "\u003cp\u003eFxPilot MCP server (stdio); set FXPILOT_URL to the app endpoint\u003c/p\u003e\n",
+          "s": "io.github.dbuedenbender:fxpilot:1.3.0",
+          "c": "fxpilot@dbuedenbender/fxpilot"
+        },
+        {
+          "a": "fxpilot-demo",
+          "d": "\u003cp\u003eFxPilot demo app \u0026quot;Order Desk\u0026quot; with the FxPilot endpoint on port 8765\u003c/p\u003e\n",
+          "s": "examples/jbang/FxPilotDemo.java",
+          "c": "fxpilot-demo@dbuedenbender/fxpilot"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "holly-cummins",
       "name": "ladder-tamboui-java",
       "stars": 1,
@@ -5226,22 +5264,6 @@
           "d": "\u003cp\u003eLadder: a terminal platform game made with TamboUI\u003c/p\u003e\n",
           "s": "ladder.java",
           "c": "ladder@holly-cummins/ladder-tamboui-java"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "gazolla",
-      "name": "MK8",
-      "stars": 1,
-      "icon": "https://avatars.githubusercontent.com/u/83936?v\u003d4",
-      "link": "https://github.com/gazolla/MK8/blob/29ed1eadbd15ca78dc310d2713e05328c907b325/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "mk8",
-          "d": "\u003cp\u003eThe MK8 platform\u0027s command: start, dev, stop, health, report, inspect an application under projects/\u003c/p\u003e\n",
-          "s": "launcher/mk8.java",
-          "c": "mk8@gazolla/MK8"
         }
       ],
       "templates": []
@@ -5306,28 +5328,6 @@
           "d": "\u003cp\u003eComplete disaster recovery backup, restore, and inspection utility for Jellyfin media server.\u003c/p\u003e\n",
           "s": "apps/jellyfin-backup/JellyfinBackup.java",
           "c": "jellyfin-backup@alaurie"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "dbuedenbender",
-      "name": "fxpilot",
-      "stars": 1,
-      "icon": "https://avatars.githubusercontent.com/u/5691507?v\u003d4",
-      "link": "https://github.com/dbuedenbender/fxpilot/blob/7e7cbb01c05847c804f413c77cfe66cf1eb9497e/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "fxpilot",
-          "d": "\u003cp\u003eFxPilot MCP server (stdio); set FXPILOT_URL to the app endpoint\u003c/p\u003e\n",
-          "s": "io.github.dbuedenbender:fxpilot:1.3.0",
-          "c": "fxpilot@dbuedenbender/fxpilot"
-        },
-        {
-          "a": "fxpilot-demo",
-          "d": "\u003cp\u003eFxPilot demo app \u0026quot;Order Desk\u0026quot; with the FxPilot endpoint on port 8765\u003c/p\u003e\n",
-          "s": "examples/jbang/FxPilotDemo.java",
-          "c": "fxpilot-demo@dbuedenbender/fxpilot"
         }
       ],
       "templates": []
@@ -6071,6 +6071,46 @@
       "templates": []
     },
     {
+      "owner": "kordamp",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/59115480?v\u003d4",
+      "link": "https://github.com/kordamp/jbang-catalog/blob/8cb01f2e6c5d97886b75f4060afa9098fae6e6ee/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "pomchecker",
+          "d": "\u003cp\u003eChecks POM files may be uploaded to Maven Central\u003c/p\u003e\n",
+          "s": "pomchecker.java",
+          "c": "pomchecker@kordamp"
+        },
+        {
+          "a": "pomchecker-snapshot",
+          "d": "\u003cp\u003eChecks POM files may be uploaded to Maven Central\u003c/p\u003e\n",
+          "s": "pomchecker_snapshot.java",
+          "c": "pomchecker-snapshot@kordamp"
+        },
+        {
+          "a": "jarviz-snapshot",
+          "d": "\u003cp\u003eJAR file analyzer\u003c/p\u003e\n",
+          "s": "jarviz_snapshot.java",
+          "c": "jarviz-snapshot@kordamp"
+        },
+        {
+          "a": "jarviz",
+          "d": "\u003cp\u003eJAR file analyzer\u003c/p\u003e\n",
+          "s": "jarviz.java",
+          "c": "jarviz@kordamp"
+        },
+        {
+          "a": "naum-snapshot",
+          "d": "\u003cp\u003eJava binary compatibility checking tool\u003c/p\u003e\n",
+          "s": "naum_snapshot.java",
+          "c": "naum-snapshot@kordamp"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "adoble",
       "name": "jbang-catalog",
       "stars": 0,
@@ -6287,6 +6327,22 @@
       "templates": []
     },
     {
+      "owner": "onecx",
+      "name": "onecx-guardrail",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/110223126?v\u003d4",
+      "link": "https://github.com/onecx/onecx-guardrail/blob/b59a6b81802897a854816453d35efb636b915e81/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "guardrail",
+          "d": "\u003cp\u003eDeterministic Clean Code \u0026amp; architecture guardrail for Java (PMD based)\u003c/p\u003e\n",
+          "s": "https://github.com/onecx/onecx-guardrail/releases/latest/download/OnecxGuardrail.java",
+          "c": "guardrail@onecx/onecx-guardrail"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "R6Y8bihv",
       "name": "MlJCFdY",
       "stars": 0,
@@ -6470,22 +6526,6 @@
           "a": "jabuti",
           "s": "https://github.com/emvnuel/jabuti-mcp/releases/latest/download/jabuti-mcp.jar",
           "c": "jabuti@emvnuel/jabuti-mcp"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "onecx",
-      "name": "onecx-guardrail",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/110223126?v\u003d4",
-      "link": "https://github.com/onecx/onecx-guardrail/blob/93fd647cb9876feb52e5e0ba7327b7b6997e3782/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "guardrail",
-          "d": "\u003cp\u003eDeterministic Clean Code \u0026amp; architecture guardrail for Java (PMD based)\u003c/p\u003e\n",
-          "s": "https://github.com/onecx/onecx-guardrail/releases/latest/download/OnecxGuardrail.java",
-          "c": "guardrail@onecx/onecx-guardrail"
         }
       ],
       "templates": []
@@ -6936,34 +6976,6 @@
           "a": "proguard-gui",
           "s": "com.guardsquare:proguard-gui:7.7.0",
           "c": "proguard-gui@jbanghub/proguard"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "asciidoctor",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/3137042?v\u003d4",
-      "link": "https://github.com/asciidoctor/jbang-catalog/blob/baeb3c08c3bd7e1d9020e41375d44a4a3c193683/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "asciidoctorj",
-          "d": "\u003cp\u003eRun AsciidoctorJ (JRuby) 3.1\u003c/p\u003e\n",
-          "s": "asciidoctorjr.java",
-          "c": "asciidoctorj@asciidoctor"
-        },
-        {
-          "a": "asciidoctorj-java",
-          "d": "\u003cp\u003eRun AsciidoctorJ (Java) 4.0.0-SNAPSHOT\u003c/p\u003e\n",
-          "s": "asciidoctorjj.java",
-          "c": "asciidoctorj-java@asciidoctor"
-        },
-        {
-          "a": "asciidoctorj-jruby",
-          "d": "\u003cp\u003eRun AsciidoctorJ (JRuby) 3.1\u003c/p\u003e\n",
-          "s": "asciidoctorjr.java",
-          "c": "asciidoctorj-jruby@asciidoctor"
         }
       ],
       "templates": []
@@ -7573,46 +7585,6 @@
       "templates": []
     },
     {
-      "owner": "kordamp",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/59115480?v\u003d4",
-      "link": "https://github.com/kordamp/jbang-catalog/blob/8cb01f2e6c5d97886b75f4060afa9098fae6e6ee/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "pomchecker",
-          "d": "\u003cp\u003eChecks POM files may be uploaded to Maven Central\u003c/p\u003e\n",
-          "s": "pomchecker.java",
-          "c": "pomchecker@kordamp"
-        },
-        {
-          "a": "pomchecker-snapshot",
-          "d": "\u003cp\u003eChecks POM files may be uploaded to Maven Central\u003c/p\u003e\n",
-          "s": "pomchecker_snapshot.java",
-          "c": "pomchecker-snapshot@kordamp"
-        },
-        {
-          "a": "jarviz-snapshot",
-          "d": "\u003cp\u003eJAR file analyzer\u003c/p\u003e\n",
-          "s": "jarviz_snapshot.java",
-          "c": "jarviz-snapshot@kordamp"
-        },
-        {
-          "a": "jarviz",
-          "d": "\u003cp\u003eJAR file analyzer\u003c/p\u003e\n",
-          "s": "jarviz.java",
-          "c": "jarviz@kordamp"
-        },
-        {
-          "a": "naum-snapshot",
-          "d": "\u003cp\u003eJava binary compatibility checking tool\u003c/p\u003e\n",
-          "s": "naum_snapshot.java",
-          "c": "naum-snapshot@kordamp"
-        }
-      ],
-      "templates": []
-    },
-    {
       "owner": "garodriguezlp",
       "name": "notes",
       "stars": 0,
@@ -7665,6 +7637,46 @@
           "d": "\u003cp\u003eCLI tool for consolidating personal financial data\u003c/p\u003e\n",
           "s": "irimo_snapshot.java",
           "c": "irimo-snapshot@garodriguezlp"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "GetKompile",
+      "name": "Krucible",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/143990542?v\u003d4",
+      "link": "https://github.com/GetKompile/Krucible/blob/f269d0782b61dc0ab51c0efbffd8d48207c5f310/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "krucible",
+          "d": "\u003cp\u003eKrucible Harness CLI — launch decision web workbench, terminal analyst, Contextual Intelligence (:8083), MCP server, and diagnostics\u003c/p\u003e\n",
+          "s": "jbang/Krucible.java",
+          "c": "krucible@GetKompile/Krucible"
+        },
+        {
+          "a": "krucible-web",
+          "d": "\u003cp\u003eKrucible browser decision workbench — Kompile web harness with zero-Angular Proof Trace, Conflict \u0026amp; Fuzzy-Type panels\u003c/p\u003e\n",
+          "s": "jbang/Krucible.java",
+          "c": "krucible-web@GetKompile/Krucible"
+        },
+        {
+          "a": "krucible-chat",
+          "d": "\u003cp\u003eKrucible interactive terminal decision analyst\u003c/p\u003e\n",
+          "s": "jbang/Krucible.java",
+          "c": "krucible-chat@GetKompile/Krucible"
+        },
+        {
+          "a": "krucible-ci",
+          "d": "\u003cp\u003eLaunch Contextual Intelligence (:8083) against Krucible\u0027s workspace\u003c/p\u003e\n",
+          "s": "jbang/Krucible.java",
+          "c": "krucible-ci@GetKompile/Krucible"
+        },
+        {
+          "a": "krucible-server",
+          "d": "\u003cp\u003eKrucible standalone MCP server (stdio or localhost HTTP)\u003c/p\u003e\n",
+          "s": "jbang/Krucible.java",
+          "c": "krucible-server@GetKompile/Krucible"
         }
       ],
       "templates": []
@@ -7779,46 +7791,6 @@
           "d": "\u003cp\u003eAWS SSM Session Manager Tunnels\u003c/p\u003e\n",
           "s": "awsssm.java",
           "c": "awsssm@base2Services"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "GetKompile",
-      "name": "Krucible",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/143990542?v\u003d4",
-      "link": "https://github.com/GetKompile/Krucible/blob/e46d7b14726b724a77ba3852508dce392ab39f09/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "krucible",
-          "d": "\u003cp\u003eKrucible Harness CLI — launch decision web workbench, terminal analyst, Contextual Intelligence (:8083), MCP server, and diagnostics\u003c/p\u003e\n",
-          "s": "jbang/Krucible.java",
-          "c": "krucible@GetKompile/Krucible"
-        },
-        {
-          "a": "krucible-web",
-          "d": "\u003cp\u003eKrucible browser decision workbench — Kompile web harness with zero-Angular Proof Trace, Conflict \u0026amp; Fuzzy-Type panels\u003c/p\u003e\n",
-          "s": "jbang/Krucible.java",
-          "c": "krucible-web@GetKompile/Krucible"
-        },
-        {
-          "a": "krucible-chat",
-          "d": "\u003cp\u003eKrucible interactive terminal decision analyst\u003c/p\u003e\n",
-          "s": "jbang/Krucible.java",
-          "c": "krucible-chat@GetKompile/Krucible"
-        },
-        {
-          "a": "krucible-ci",
-          "d": "\u003cp\u003eLaunch Contextual Intelligence (:8083) against Krucible\u0027s workspace\u003c/p\u003e\n",
-          "s": "jbang/Krucible.java",
-          "c": "krucible-ci@GetKompile/Krucible"
-        },
-        {
-          "a": "krucible-server",
-          "d": "\u003cp\u003eKrucible standalone MCP server (stdio or localhost HTTP)\u003c/p\u003e\n",
-          "s": "jbang/Krucible.java",
-          "c": "krucible-server@GetKompile/Krucible"
         }
       ],
       "templates": []
@@ -7966,54 +7938,6 @@
           "d": "\u003cp\u003eDataLinq - cross-vendor JDBC data-migration TUI (DevsLab Co., Ltd.)\u003c/p\u003e\n",
           "s": "https://github.com/devslab-kr/datalinq/releases/latest/download/datalinq.jar",
           "c": "datalinq@devslab-kr/datalinq"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "philippart-s",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/26224751?v\u003d4",
-      "link": "https://github.com/philippart-s/jbang-catalog/blob/a1c41541d19e3e07b41f99f52c9c3ed20924cc2c/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "llm-size",
-          "d": "\u003cp\u003eMemory needed to serve an LLM: weights + KV cache + margin, from its Hugging Face model card\u003c/p\u003e\n",
-          "s": "llm-size/llm-size.java",
-          "c": "llm-size@philippart-s"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "SimonScholz",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/7559962?v\u003d4",
-      "link": "https://github.com/SimonScholz/jbang-catalog/blob/2cc41ee6e972c583ecf4f1e23178b51b9e443ae0/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "qr-code-app",
-          "d": "\u003cp\u003eQR code with logo app by Simon Scholz\u003c/p\u003e\n",
-          "s": "https://github.com/SimonScholz/qr-code-with-logo/releases/download/0.4.0/qr-code-app-all.jar",
-          "c": "qr-code-app@SimonScholz"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "teggr",
-      "name": "j2html-toolkit",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/837787?v\u003d4",
-      "link": "https://github.com/teggr/j2html-toolkit/blob/8e84f1f0309ece4788a6cab812b9e99b5c834542/jbang/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "j2htmlInit",
-          "d": "\u003cp\u003eInitialize a Maven pom.xml with j2html-toolkit dependencies\u003c/p\u003e\n",
-          "s": "j2htmlInit.java",
-          "c": "j2htmlInit@teggr/j2html-toolkit~jbang"
         }
       ],
       "templates": []
@@ -8272,6 +8196,34 @@
       "templates": []
     },
     {
+      "owner": "asciidoctor",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/3137042?v\u003d4",
+      "link": "https://github.com/asciidoctor/jbang-catalog/blob/baeb3c08c3bd7e1d9020e41375d44a4a3c193683/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "asciidoctorj",
+          "d": "\u003cp\u003eRun AsciidoctorJ (JRuby) 3.1\u003c/p\u003e\n",
+          "s": "asciidoctorjr.java",
+          "c": "asciidoctorj@asciidoctor"
+        },
+        {
+          "a": "asciidoctorj-java",
+          "d": "\u003cp\u003eRun AsciidoctorJ (Java) 4.0.0-SNAPSHOT\u003c/p\u003e\n",
+          "s": "asciidoctorjj.java",
+          "c": "asciidoctorj-java@asciidoctor"
+        },
+        {
+          "a": "asciidoctorj-jruby",
+          "d": "\u003cp\u003eRun AsciidoctorJ (JRuby) 3.1\u003c/p\u003e\n",
+          "s": "asciidoctorjr.java",
+          "c": "asciidoctorj-jruby@asciidoctor"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "btraceio",
       "name": "jbang-catalog",
       "stars": 0,
@@ -8337,6 +8289,28 @@
           "d": "\u003cp\u003eBTrace client launcher (latest snapshot)\u003c/p\u003e\n",
           "s": "btrace-latest.java",
           "c": "btrace-latest@btraceio"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "ngu",
+      "name": "jdal",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/31040825?v\u003d4",
+      "link": "https://github.com/ngu/jdal/blob/2dd5e2c846aa0c7d84ba5e0139aa1647940c4e37/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "jdal",
+          "d": "\u003cp\u003ejdal: inspect and convert vector geodata (GeoPackage, PostGIS, GeoJSON, shapefile, CSV, GML, WFS, OGC API Features)\u003c/p\u003e\n",
+          "s": "https://github.com/ngu/jdal/releases/latest/download/jdal.jar",
+          "c": "jdal@ngu/jdal"
+        },
+        {
+          "a": "jdal-dev",
+          "d": "\u003cp\u003ejdal from a checkout: needs \u0027mvn install\u0027 first (jars from ~/.m2)\u003c/p\u003e\n",
+          "s": "jbang/jdal.java",
+          "c": "jdal-dev@ngu/jdal"
         }
       ],
       "templates": []
@@ -8785,6 +8759,22 @@
       "templates": []
     },
     {
+      "owner": "robintegg-createfuture",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/197741822?v\u003d4",
+      "link": "https://github.com/robintegg-createfuture/jbang-catalog/blob/75da0d52decd1ffcebfe92fada113c5ee4321af5/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "caniaccessprivategithubrepos",
+          "d": "\u003cp\u003eDetermine if the local environment is setup to access private GitHub repositories\u003c/p\u003e\n",
+          "s": "caniaccessprivategithubrepos.java",
+          "c": "caniaccessprivategithubrepos@robintegg-createfuture"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "dotCMS",
       "name": "jbang-catalog",
       "stars": 0,
@@ -8880,6 +8870,54 @@
       "templates": []
     },
     {
+      "owner": "teggr",
+      "name": "electrostatic",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/837787?v\u003d4",
+      "link": "https://github.com/teggr/electrostatic/blob/1eb8bddee19d8f3e0e4129ef5b95003ff4e3edec/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "electrostatic",
+          "d": "\u003cp\u003eElectrostatic static site generator CLI - build and serve static sites\u003c/p\u003e\n",
+          "s": "io.github.teggr:electrostatic-cli:0.0.1-SNAPSHOT",
+          "c": "electrostatic@teggr/electrostatic"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "philippart-s",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/26224751?v\u003d4",
+      "link": "https://github.com/philippart-s/jbang-catalog/blob/a1c41541d19e3e07b41f99f52c9c3ed20924cc2c/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "llm-size",
+          "d": "\u003cp\u003eMemory needed to serve an LLM: weights + KV cache + margin, from its Hugging Face model card\u003c/p\u003e\n",
+          "s": "llm-size/llm-size.java",
+          "c": "llm-size@philippart-s"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "SimonScholz",
+      "name": "jbang-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/7559962?v\u003d4",
+      "link": "https://github.com/SimonScholz/jbang-catalog/blob/2cc41ee6e972c583ecf4f1e23178b51b9e443ae0/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "qr-code-app",
+          "d": "\u003cp\u003eQR code with logo app by Simon Scholz\u003c/p\u003e\n",
+          "s": "https://github.com/SimonScholz/qr-code-with-logo/releases/download/0.4.0/qr-code-app-all.jar",
+          "c": "qr-code-app@SimonScholz"
+        }
+      ],
+      "templates": []
+    },
+    {
       "owner": "akilisha",
       "name": "cafeai",
       "stars": 0,
@@ -8953,22 +8991,6 @@
           "d": "\u003cp\u003eReads your spring-configuration-metadata.json and generates Markdown/AsciiDoc/HTML/XML based documentation from it.\u003c/p\u003e\n",
           "s": "SpringConfigurationPropertyDocumenter.java",
           "c": "spring-configuration-property-documenter@rodnansol"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "teggr",
-      "name": "electrostatic",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/837787?v\u003d4",
-      "link": "https://github.com/teggr/electrostatic/blob/1bca4661ecf54439f2630c0de670f37a903db1ce/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "electrostatic",
-          "d": "\u003cp\u003eElectrostatic static site generator CLI - build and serve static sites\u003c/p\u003e\n",
-          "s": "io.github.teggr:electrostatic-cli:0.0.1-SNAPSHOT",
-          "c": "electrostatic@teggr/electrostatic"
         }
       ],
       "templates": []
@@ -9167,22 +9189,6 @@
       "templates": []
     },
     {
-      "owner": "robintegg-createfuture",
-      "name": "jbang-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/197741822?v\u003d4",
-      "link": "https://github.com/robintegg-createfuture/jbang-catalog/blob/75da0d52decd1ffcebfe92fada113c5ee4321af5/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "caniaccessprivategithubrepos",
-          "d": "\u003cp\u003eDetermine if the local environment is setup to access private GitHub repositories\u003c/p\u003e\n",
-          "s": "caniaccessprivategithubrepos.java",
-          "c": "caniaccessprivategithubrepos@robintegg-createfuture"
-        }
-      ],
-      "templates": []
-    },
-    {
       "owner": "jbanghub",
       "name": "libgdx",
       "stars": 0,
@@ -9209,28 +9215,6 @@
           "d": "\u003cp\u003eOne-shot PostgreSQL executor for LLM agents\u003c/p\u003e\n",
           "s": "pgcheck.java",
           "c": "pgcheck@garodriguezlp/pgcheck"
-        }
-      ],
-      "templates": []
-    },
-    {
-      "owner": "ngu",
-      "name": "jdal",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/31040825?v\u003d4",
-      "link": "https://github.com/ngu/jdal/blob/723f6dfe07269167789ed0e268064da2a35f55f9/jbang-catalog.json",
-      "aliases": [
-        {
-          "a": "jdal",
-          "d": "\u003cp\u003ejdal: inspect and convert vector geodata (GeoPackage, PostGIS, GeoJSON, shapefile, CSV, GML, WFS, OGC API Features)\u003c/p\u003e\n",
-          "s": "https://github.com/hallvard/jdal/releases/latest/download/jdal.jar",
-          "c": "jdal@ngu/jdal"
-        },
-        {
-          "a": "jdal-dev",
-          "d": "\u003cp\u003ejdal from a checkout: needs \u0027mvn install\u0027 first (jars from ~/.m2)\u003c/p\u003e\n",
-          "s": "jbang/jdal.java",
-          "c": "jdal-dev@ngu/jdal"
         }
       ],
       "templates": []
@@ -9373,6 +9357,22 @@
           "d": "\u003cp\u003eCLI for FormHandle — form submissions as email\u003c/p\u003e\n",
           "s": "src/main/java/dev/formhandle/cli/Main.java",
           "c": "formhandle@ParapluOU/formhandle-sdk~java"
+        }
+      ],
+      "templates": []
+    },
+    {
+      "owner": "teggr",
+      "name": "j2html-toolkit",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/837787?v\u003d4",
+      "link": "https://github.com/teggr/j2html-toolkit/blob/29228f1d87dc889d767dcd133cc118a2e1ab886a/jbang/jbang-catalog.json",
+      "aliases": [
+        {
+          "a": "j2htmlInit",
+          "d": "\u003cp\u003eInitialize a Maven pom.xml with j2html-toolkit dependencies\u003c/p\u003e\n",
+          "s": "j2htmlInit.java",
+          "c": "j2htmlInit@teggr/j2html-toolkit~jbang"
         }
       ],
       "templates": []
@@ -9570,6 +9570,21 @@
       ]
     },
     {
+      "owner": "kmos",
+      "name": "debezium-catalog",
+      "stars": 0,
+      "icon": "https://avatars.githubusercontent.com/u/8403734?v\u003d4",
+      "link": "https://github.com/kmos/debezium-catalog/blob/46facae6c2987f8f5082d24f327ad97376a82698/jbang-catalog.json",
+      "aliases": [],
+      "templates": [
+        {
+          "a": "capturing",
+          "d": "\u003cp\u003eSimple Debezium Capturing script\u003c/p\u003e\n",
+          "c": "capturing@kmos/debezium-catalog"
+        }
+      ]
+    },
+    {
       "owner": "nandorholozsnyak",
       "name": "jbang-cloud",
       "stars": 0,
@@ -9611,21 +9626,6 @@
           "a": "q-aws-lambda-ecs-event-tf",
           "d": "\u003cp\u003eQuarkus AWS Lambda template to handle ECS event\u003c/p\u003e\n",
           "c": "q-aws-lambda-ecs-event-tf@nandorholozsnyak/jbang-cloud"
-        }
-      ]
-    },
-    {
-      "owner": "kmos",
-      "name": "debezium-catalog",
-      "stars": 0,
-      "icon": "https://avatars.githubusercontent.com/u/8403734?v\u003d4",
-      "link": "https://github.com/kmos/debezium-catalog/blob/46facae6c2987f8f5082d24f327ad97376a82698/jbang-catalog.json",
-      "aliases": [],
-      "templates": [
-        {
-          "a": "capturing",
-          "d": "\u003cp\u003eSimple Debezium Capturing script\u003c/p\u003e\n",
-          "c": "capturing@kmos/debezium-catalog"
         }
       ]
     }

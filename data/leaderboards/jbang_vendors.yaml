@@ -1,18 +1,18 @@
-# JBang versions usage data total count: 10537
+# JBang versions usage data total count: 10509
 - name: Eclipse Adoptium
-  percentage: 32.4
+  percentage: 32.5
 - name: Oracle Corporation
   percentage: 19.3
 - name: Amazon.com Inc.
-  percentage: 7.4
+  percentage: 7.5
 - name: Homebrew
-  percentage: 7.0
+  percentage: 6.9
 - name: Ubuntu
   percentage: 6.4
 - name: Azul Systems, Inc.
   percentage: 5.8
 - name: Microsoft
-  percentage: 3.9
+  percentage: 3.8
 - name: GraalVM Community
   percentage: 3.1
 - name: Red Hat, Inc.
@@ -22,7 +22,7 @@
 - name: Arch Linux
   percentage: 1.8
 - name: JetBrains s.r.o.
-  percentage: 1.5
+  percentage: 1.6
 - name: BellSoft
   percentage: 1.5
 - name: Debian
@@ -30,7 +30,7 @@
 - name: Eclipse OpenJ9
   percentage: 0.8
 - name: Temurin
-  percentage: 0.7
+  percentage: 0.8
 - name: OpenLogic
   percentage: 0.5
 - name: AdoptOpenJDK
@@ -39,9 +39,9 @@
   percentage: 0.2
 - name: wolfi
   percentage: 0.2
-- name: Private Build
-  percentage: 0.1
 - name: Gentoo
+  percentage: 0.1
+- name: Private Build
   percentage: 0.1
 - name: Termux
   percentage: 0.1
@@ -57,11 +57,11 @@
   percentage: 0.0
 - name: Axiom JSC
   percentage: 0.0
-- name: MacPorts
-  percentage: 0.0
 - name: Artix Linux
   percentage: 0.0
 - name: Eclipse Foundation
+  percentage: 0.0
+- name: MacPorts
   percentage: 0.0
 - name: OpenJDK BSD Porting Team
   percentage: 0.0
